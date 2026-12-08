@@ -84,3 +84,5 @@ select{cursor:pointer;max-width:100%}
   .status img{width:29px;height:29px}
   .footer{gap:4px 7px;padding-block:6px;font-size:11px}
 }
+
+.estimate{display:block;color:var(--muted);font-size:12px}

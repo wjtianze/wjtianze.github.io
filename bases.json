@@ -1,1 +1,1841 @@
-[]
+[
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGSb3umXPXbFsuM7-esyzX",
+    "source": "https://t.me/clashwithwoc/3520",
+    "preview": "./layout-media/3520-1.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAABgAAAAMSTMqamzUM9y5RUPiO51Ic",
+    "source": "https://t.me/clashwithwoc/3520",
+    "preview": "./layout-media/3520-2.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKHhy4ZeTnL8xVy1KxbKF0g",
+    "source": "https://t.me/clashwithwoc/3520",
+    "preview": "./layout-media/3520-3.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAANAAAAAKHaPzTm6tKoM-cS310V3GU",
+    "source": "https://t.me/clashwithwoc/3520",
+    "preview": "./layout-media/3520-4.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "legend1",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAAQAAAAMtoQMkiOgDMdXIk2FJnEvG",
+    "source": "https://t.me/clashwithwoc/3521",
+    "preview": "./layout-media/3521-1.webp",
+    "defenseImage": "./layout-media/3521-1-def.webp",
+    "rank": 38
+  },
+  {
+    "townHall": 18,
+    "type": "legend2",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAFwAAAALLXfuyEu4acH7miL5hWGj3",
+    "source": "https://t.me/clashwithwoc/3524",
+    "preview": "./layout-media/3524-1.webp",
+    "defenseImage": "./layout-media/3524-1-def.webp",
+    "trophies": 429,
+    "defensePlayed": 24,
+    "defenseLimit": 30,
+    "defenseActual": 343
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZfAt7FTPSt-HkpwPtHUV",
+    "source": "https://t.me/clashwithwoc/3525",
+    "preview": "./layout-media/3525-1.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZjG3mGHVf8C_Lh0Ut1wK",
+    "source": "https://t.me/clashwithwoc/3525",
+    "preview": "./layout-media/3525-2.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZnLeSHm8KcfW-mZvVeiD",
+    "source": "https://t.me/clashwithwoc/3525",
+    "preview": "./layout-media/3525-3.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZr0Ruq42fCTtShmREfkD",
+    "source": "https://t.me/clashwithwoc/3525",
+    "preview": "./layout-media/3525-4.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGaGvrOtAdY0m32_yyu2hb",
+    "source": "https://t.me/clashwithwoc/3526",
+    "preview": "./layout-media/3526-1.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGaCzDtYkYxtSqHIalJJvg",
+    "source": "https://t.me/clashwithwoc/3526",
+    "preview": "./layout-media/3526-2.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAVgAAAAH3E0aUHfBQ5eV0WAjQErzf",
+    "source": "https://t.me/clashwithwoc/3526",
+    "preview": "./layout-media/3526-3.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZ7DtCn3q1Zep5j_hjleq",
+    "source": "https://t.me/clashwithwoc/3526",
+    "preview": "./layout-media/3526-4.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAIGZ-sNnumIKNM5j9OsYWEg",
+    "source": "https://t.me/clashwithwoc/3526",
+    "preview": "./layout-media/3526-5.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAABAAAAAMqCaTFkZjT2vV4TwKIQj-l",
+    "source": "https://t.me/clashwithwoc/3553",
+    "preview": "./layout-media/3553-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVAAAAAIHchXXQcflJrkUQpWd_Y24",
+    "source": "https://t.me/clashwithwoc/3554",
+    "preview": "./layout-media/3554-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVAAAAAIHcoHQ5TFOUi2rUJvoPz8J",
+    "source": "https://t.me/clashwithwoc/3559",
+    "preview": "./layout-media/3559-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLaAJ7548Pv7MsP-Px9jT1",
+    "source": "https://t.me/clashwithwoc/3560",
+    "preview": "./layout-media/3560-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPAAAAAJp8ERsH4rrZ6BKwRD_YOya",
+    "source": "https://t.me/clashwithwoc/3560",
+    "preview": "./layout-media/3560-2.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLaVWtKMQqR7rGvF-3kSDF",
+    "source": "https://t.me/clashwithwoc/3562",
+    "preview": "./layout-media/3562-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALLaVrznWNs5aOpBpTiBMYE",
+    "source": "https://t.me/clashwithwoc/3562",
+    "preview": "./layout-media/3562-2.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALLazKpFAdxGNjdzar4ZkUp",
+    "source": "https://t.me/clashwithwoc/3564",
+    "preview": "./layout-media/3564-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALLayyMJqTqreyUi6f4GuYP",
+    "source": "https://t.me/clashwithwoc/3564",
+    "preview": "./layout-media/3564-2.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAEwAAAALbz-fo6fPh6SnOSvuQhEyO",
+    "source": "https://t.me/clashwithwoc/3594",
+    "preview": "./layout-media/3594-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLhwLANMJpIZEttjOo9Apn",
+    "source": "https://t.me/clashwithwoc/3600",
+    "preview": "./layout-media/3600-1.webp",
+    "defenseImage": "./layout-media/3600-1-def.webp",
+    "trophies": 378,
+    "defensePlayed": 5,
+    "defenseLimit": 30,
+    "defenseActual": 63
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAARAAAAAJS7HU9mYCU4IGwmGWz6NHr",
+    "source": "https://t.me/clashwithwoc/3601",
+    "preview": "./layout-media/3601-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAATAAAAAIZmUCr2rntf5PZsPLOVWsT",
+    "source": "https://t.me/clashwithwoc/3602",
+    "preview": "./layout-media/3602-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAgAAAAMz9DWmfGFlB86i8lJZGnqh",
+    "source": "https://t.me/clashwithwoc/3603",
+    "preview": "./layout-media/3603-1.webp",
+    "defenseImage": "./layout-media/3603-1-def.webp",
+    "trophies": 667,
+    "defensePlayed": 9,
+    "defenseLimit": 30,
+    "defenseActual": 200
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-17",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAgAAAAMz9DEYr12hcO1kQXGU2MoY",
+    "source": "https://t.me/clashwithwoc/3606",
+    "preview": "./layout-media/3606-1.webp",
+    "defenseImage": "./layout-media/3606-1-def.webp",
+    "trophies": 366,
+    "defensePlayed": 10,
+    "defenseLimit": 30,
+    "defenseActual": 122
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-18",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHgAAAALAndZL5bGVfE0dB3YVcrd7",
+    "source": "https://t.me/clashwithwoc/3609",
+    "preview": "./layout-media/3609-1.webp",
+    "defenseImage": "./layout-media/3609-1-def.webp",
+    "rank": 185
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-18",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALLkVia8oZKLvBDoAvVYkeY",
+    "source": "https://t.me/clashwithwoc/3618",
+    "preview": "./layout-media/3618-1.webp",
+    "defenseImage": "./layout-media/3618-1-def.webp",
+    "trophies": -216
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-18",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLl7wSIB4eK_hA_oWBxmvo",
+    "source": "https://t.me/clashwithwoc/3624",
+    "preview": "./layout-media/3624-1.webp",
+    "defenseImage": "./layout-media/3624-1-def.webp",
+    "trophies": -224
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-19",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJTDNraWg0UibGPFpWe3lS1",
+    "source": "https://t.me/clashwithwoc/3630",
+    "preview": "./layout-media/3630-1.webp",
+    "defenseImage": "./layout-media/3630-1-def.webp",
+    "rank": 49
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-19",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLqQrunS1mF-W42QZsScna",
+    "source": "https://t.me/clashwithwoc/3634",
+    "preview": "./layout-media/3634-1.webp",
+    "defenseImage": "./layout-media/3634-1-def.webp",
+    "trophies": -221
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-19",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALLrKaSuqtGPM-x2nSupCVk",
+    "source": "https://t.me/clashwithwoc/3637",
+    "preview": "./layout-media/3637-1.webp",
+    "defenseImage": "./layout-media/3637-1-def.webp",
+    "trophies": -226
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-20",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJTIlYewCqFaxSO-Ke8StzN",
+    "source": "https://t.me/clashwithwoc/3640",
+    "preview": "./layout-media/3640-1.webp",
+    "defenseImage": "./layout-media/3640-1-def.webp",
+    "rank": 153
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-11-20",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAQAAAAMuipcdrN4dA-j9RearmpiE",
+    "source": "https://t.me/clashwithwoc/3641",
+    "preview": "./layout-media/3641-1.webp",
+    "defenseImage": "./layout-media/3641-1-def.webp",
+    "trophies": 369,
+    "defensePlayed": 8,
+    "defenseLimit": 24,
+    "defenseActual": 123
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-20",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAQAAAAMulvQG821c18ncOn8hYf1R",
+    "source": "https://t.me/clashwithwoc/3649",
+    "preview": "./layout-media/3649-1.webp",
+    "defenseImage": "./layout-media/3649-1-def.webp",
+    "trophies": -169
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-21",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPwAAAAJkh9eKbYDh3IX3bWPw5VMY",
+    "source": "https://t.me/clashwithwoc/3652",
+    "preview": "./layout-media/3652-1.webp",
+    "defenseImage": "./layout-media/3652-1-def.webp",
+    "rank": 5
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-21",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHwAAAALEKO7CCdS77Hg86u3L5Czj",
+    "source": "https://t.me/clashwithwoc/3653",
+    "preview": "./layout-media/3653-1.webp",
+    "defenseImage": "./layout-media/3653-1-def.webp",
+    "trophies": 400,
+    "defensePlayed": 12,
+    "defenseLimit": 30,
+    "defenseActual": 160
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-21",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALL4zlDYS_OzHCr9tHBcFz7",
+    "source": "https://t.me/clashwithwoc/3655",
+    "preview": "./layout-media/3655-1.webp",
+    "defenseImage": "./layout-media/3655-1-def.webp",
+    "trophies": -252
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-11-21",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAANgAAAAKS7YvNuhpmvSyYN6XsvsGA",
+    "source": "https://t.me/clashwithwoc/3656",
+    "preview": "./layout-media/3656-1.webp",
+    "defenseImage": "./layout-media/3656-1-def.webp",
+    "trophies": 338,
+    "defensePlayed": 20,
+    "defenseLimit": 24,
+    "defenseActual": 282
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-22",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAASAAAAAIweVmYpoG3VdqhcaL6Qhuk",
+    "source": "https://t.me/clashwithwoc/3657",
+    "preview": "./layout-media/3657-1.webp",
+    "defenseImage": "./layout-media/3657-1-def.webp",
+    "rank": 116
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-22",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAASgAAAAI6F8qPSe_3XdiWlpI_3TzW",
+    "source": "https://t.me/clashwithwoc/3658",
+    "preview": "./layout-media/3658-1.webp",
+    "defenseImage": "./layout-media/3658-1-def.webp",
+    "trophies": 539,
+    "defensePlayed": 28,
+    "defenseLimit": 30,
+    "defenseActual": 503
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-22",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAOAAAAAKTfuKWHnMGZuYz4hhXGwos",
+    "source": "https://t.me/clashwithwoc/3659",
+    "preview": "./layout-media/3659-1.webp",
+    "defenseImage": "./layout-media/3659-1-def.webp",
+    "trophies": 536,
+    "defensePlayed": 7,
+    "defenseLimit": 30,
+    "defenseActual": 125
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-11-22",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAUwAAAAIGhjTBWxl3xi5ziA1FoedB",
+    "source": "https://t.me/clashwithwoc/3660",
+    "preview": "./layout-media/3660-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-23",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAATAAAAAIZ8HmuE_KSlmO01Yg4T37b",
+    "source": "https://t.me/clashwithwoc/3661",
+    "preview": "./layout-media/3661-1.webp",
+    "defenseImage": "./layout-media/3661-1-def.webp",
+    "rank": 102
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-23",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALMKhsqyFPHQSTyz4Zhgurp",
+    "source": "https://t.me/clashwithwoc/3662",
+    "preview": "./layout-media/3662-1.webp",
+    "defenseImage": "./layout-media/3662-1-def.webp",
+    "trophies": 511,
+    "defensePlayed": 24,
+    "defenseLimit": 30,
+    "defenseActual": 409
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-23",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALMK9WIBUOEcNrQo-6_RnA3",
+    "source": "https://t.me/clashwithwoc/3663",
+    "preview": "./layout-media/3663-1.webp",
+    "defenseImage": "./layout-media/3663-1-def.webp",
+    "trophies": 567
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-23",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALMNl7xvb6azBiPuO4WQndn",
+    "source": "https://t.me/clashwithwoc/3664",
+    "preview": "./layout-media/3664-1.webp",
+    "defenseImage": "./layout-media/3664-1-def.webp",
+    "trophies": -247
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-24",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOAAAAAKTnFZ5n68-4NtObsEFDRUh",
+    "source": "https://t.me/clashwithwoc/3665",
+    "preview": "./layout-media/3665-1.webp",
+    "defenseImage": "./layout-media/3665-1-def.webp",
+    "trophies": 621
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-24",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJToPbKDX9VGP-jvJf5MyOF",
+    "source": "https://t.me/clashwithwoc/3666",
+    "preview": "./layout-media/3666-1.webp",
+    "defenseImage": "./layout-media/3666-1-def.webp",
+    "rank": 60
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-24",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAABgAAAAMTQYAxdWd6f26gsq5uFAXU",
+    "source": "https://t.me/clashwithwoc/3667",
+    "preview": "./layout-media/3667-1.webp",
+    "defenseImage": "./layout-media/3667-1-def.webp",
+    "trophies": 504
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-24",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAANgAAAAKTLuM7YrPzbd99VDzs9bon",
+    "source": "https://t.me/clashwithwoc/3668",
+    "preview": "./layout-media/3668-1.webp",
+    "defenseImage": "./layout-media/3668-1-def.webp",
+    "trophies": 591
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-11-25",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAALgAAAAKqWGR3wjFzjbweAkSQo_Ov",
+    "source": "https://t.me/clashwithwoc/3669",
+    "preview": "./layout-media/3669-1.webp",
+    "defenseImage": "./layout-media/3669-1-def.webp",
+    "trophies": 476
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-25",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAUwAAAAIGl4msOpQzldjVaHX-ts3B",
+    "source": "https://t.me/clashwithwoc/3670",
+    "preview": "./layout-media/3670-1.webp",
+    "defenseImage": "./layout-media/3670-1-def.webp",
+    "rank": 109
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-25",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAQAAAAMvMHzeqUsvmUazJ8Vz6SVC",
+    "source": "https://t.me/clashwithwoc/3671",
+    "preview": "./layout-media/3671-1.webp",
+    "defenseImage": "./layout-media/3671-1-def.webp",
+    "trophies": -195
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-25",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALMadRKWa_dS2-UF0MkzVjr",
+    "source": "https://t.me/clashwithwoc/3673",
+    "preview": "./layout-media/3673-1.webp",
+    "defenseImage": "./layout-media/3673-1-def.webp",
+    "trophies": -237,
+    "defensePlayed": 6,
+    "defenseLimit": 8,
+    "defenseActual": -178
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-26",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAgAAAAM0ATdMOFSzo0NqGuDE7Ty0",
+    "source": "https://t.me/clashwithwoc/3675",
+    "preview": "./layout-media/3675-1.webp",
+    "defenseImage": "./layout-media/3675-1-def.webp",
+    "rank": 142
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-26",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAALgAAAAKpu5Du-zFbCL0MBMHknzBC",
+    "source": "https://t.me/clashwithwoc/3676",
+    "preview": "./layout-media/3676-1.webp",
+    "defenseImage": "./layout-media/3676-1-def.webp",
+    "trophies": 480,
+    "defensePlayed": 14,
+    "defenseLimit": 30,
+    "defenseActual": 224
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-11-26",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAAwAAAAMrwRg9JLBlVhOcBq1pAvtD",
+    "source": "https://t.me/clashwithwoc/3678",
+    "preview": "./layout-media/3678-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-27",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKD0hOk_tsXJJo2iXhU4Zx6",
+    "source": "https://t.me/clashwithwoc/3681",
+    "preview": "./layout-media/3681-1.webp",
+    "defenseImage": "./layout-media/3681-1-def.webp",
+    "rank": 51
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-27",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAARAAAAAJT9PLrP0sMPHkMPRl4BteH",
+    "source": "https://t.me/clashwithwoc/3684",
+    "preview": "./layout-media/3684-1.webp",
+    "defenseImage": "./layout-media/3684-1-def.webp",
+    "trophies": -155
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-27",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUgAAAAII9qKfcNEe-GDdJR6tbiv2",
+    "source": "https://t.me/clashwithwoc/3697",
+    "preview": "./layout-media/3697-1.webp",
+    "defenseImage": "./layout-media/3697-1-def.webp",
+    "trophies": 621,
+    "defensePlayed": 10,
+    "defenseLimit": 30,
+    "defenseActual": 207
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-28",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHs7S6FuowteVV6E7OZxiy",
+    "source": "https://t.me/clashwithwoc/3701",
+    "preview": "./layout-media/3701-1.webp",
+    "defenseImage": "./layout-media/3701-1-def.webp",
+    "rank": 5
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-28",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAMQAAAAKZjfGQfC5RwHZtaDcATTgS",
+    "source": "https://t.me/clashwithwoc/3702",
+    "preview": "./layout-media/3702-1.webp",
+    "defenseImage": "./layout-media/3702-1-def.webp",
+    "trophies": -203,
+    "defensePlayed": 6,
+    "defenseLimit": 8,
+    "defenseActual": -152
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-28",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAABQAAAAMcO5vjirU6E8pzhSv8PGSU",
+    "source": "https://t.me/clashwithwoc/3704",
+    "preview": "./layout-media/3704-1.webp",
+    "defenseImage": "./layout-media/3704-1-def.webp",
+    "trophies": 477
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-28",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMvgUtauXJqw17E6XbqA9a2",
+    "source": "https://t.me/clashwithwoc/3705",
+    "preview": "./layout-media/3705-1.webp",
+    "defenseImage": "./layout-media/3705-1-def.webp",
+    "trophies": -222
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-29",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJUK6chix6GqabX36J71NyQ",
+    "source": "https://t.me/clashwithwoc/3706",
+    "preview": "./layout-media/3706-1.webp",
+    "defenseImage": "./layout-media/3706-1-def.webp",
+    "rank": 24
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-29",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAOwAAAAKDyNdNMCcFpydGb8f-hStl",
+    "source": "https://t.me/clashwithwoc/3710",
+    "preview": "./layout-media/3710-1.webp",
+    "defenseImage": "./layout-media/3710-1-def.webp",
+    "trophies": -175
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-11-30",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMvvpher6RutbdenbYntgUN",
+    "source": "https://t.me/clashwithwoc/3711",
+    "preview": "./layout-media/3711-1.webp",
+    "defenseImage": "./layout-media/3711-1-def.webp",
+    "trophies": 453,
+    "defensePlayed": 16,
+    "defenseLimit": 24,
+    "defenseActual": 302
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-11-30",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJUPM_LRZJFS9tgm-T5mMzE",
+    "source": "https://t.me/clashwithwoc/3712",
+    "preview": "./layout-media/3712-1.webp",
+    "defenseImage": "./layout-media/3712-1-def.webp",
+    "rank": 34
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-30",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFQAAAALSuA4-Mzl6PTgd54CPCa6a",
+    "source": "https://t.me/clashwithwoc/3714",
+    "preview": "./layout-media/3714-1.webp",
+    "defenseImage": "./layout-media/3714-1-def.webp",
+    "trophies": 543
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-11-30",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMv0FPM1BBBOf7DW3KgNJZV",
+    "source": "https://t.me/clashwithwoc/3715",
+    "preview": "./layout-media/3715-1.webp",
+    "defenseImage": "./layout-media/3715-1-def.webp",
+    "trophies": 605
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-01",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJUUwYFwsQC50MPJD5FelBB",
+    "source": "https://t.me/clashwithwoc/3737",
+    "preview": "./layout-media/3737-1.webp",
+    "defenseImage": "./layout-media/3737-1-def.webp",
+    "rank": 65
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-01",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMv0MPqkVI2_BNzdmUVBsIp",
+    "source": "https://t.me/clashwithwoc/3742",
+    "preview": "./layout-media/3742-1.webp",
+    "defenseImage": "./layout-media/3742-1-def.webp",
+    "trophies": 428
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-12-01",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAwAAAAMq4nEBlVTkoTvu_6vj2KLq",
+    "source": "https://t.me/clashwithwoc/3744",
+    "preview": "./layout-media/3744-1.webp",
+    "defenseImage": "./layout-media/3744-1-def.webp",
+    "trophies": 505
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-04",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHAAAAALJcF28y3oyYsJd0CyRPEj4",
+    "source": "https://t.me/clashwithwoc/3773",
+    "preview": "./layout-media/3773-1.webp",
+    "defenseImage": "./layout-media/3773-1-def.webp",
+    "rank": 40
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAATQAAAAIZqfzJouOwAwCkw4sD0x_a",
+    "source": "https://t.me/clashwithwoc/3750",
+    "preview": "./layout-media/3750-1.webp",
+    "defenseImage": "./layout-media/3750-1-def.webp",
+    "trophies": 492
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvyywBgiSBW2lrCd27gR6W",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p1-1.webp",
+    "pdfPage": 1
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvyzBhOi7qmVeerZJoS162",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p1-2.webp",
+    "pdfPage": 1
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvyzNs1ZQAIFnWM7vqglt4",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p2-1.webp",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvyzh7KLBb_TMUrH3QMMUk",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p2-2.webp",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvyz3OD-ckPGxAabnAjtEp",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p3-1.webp",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvy0kdH_x-08pPKx5ndX2H",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p3-2.webp",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvy2kkp8Grg2BdTLOFjoN2",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p4-1.webp",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvy2-6H50VX1eZx2BI776r",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p4-2.webp",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvy3RWDP700C7zFbkaEF5i",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p5-1.webp",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvy-qvK2HKC1vyywVoi1Iq",
+    "source": "https://t.me/clashwithwoc/3752",
+    "preview": "./layout-media/3752-p5-2.webp",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAQQAAAAJlegv3BDkJI-zxQ5jhK58p",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p2-1.webp",
+    "reinforcements": "2 冰人 + 1 女巫 + 1 锅炉",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAASAAAAAIxzmtbpX8EuRF_MSjZsvHA",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p3-1.webp",
+    "reinforcements": "1 锅炉 + 1 冰人 + 2 女巫 + 猎手",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALw-lH6gT9XPVoH0c_eVCkX",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p4-1.webp",
+    "reinforcements": "1 锅炉 + 1 冰人 + 1 猎手 + 21 弓箭手",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxo228WB_sZRgmoWVqchrn",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p5-1.webp",
+    "reinforcements": "1 锅炉 + 2 冰人 + 1 女巫",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAWgAAAAH-cxoBsXDWO94SkOFZASIT",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p6-1.webp",
+    "reinforcements": "1 锅炉 + 1 女巫 + 1 冰人 + 剩余 弓箭手",
+    "pdfPage": 6
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAADwAAAALxxXA_rwLuYB_S00Ksc3t8",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p7-1.webp",
+    "reinforcements": "1 锅炉 + 1 冰人 + 1 猎手 + 21 弓箭手",
+    "pdfPage": 7
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxo3HE8fqeRfWTgPrUp1DM",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p8-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫 + 1 猎手",
+    "pdfPage": 8
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAIwAAAALGZ1rNJXYIIKvYiZSWJNdx",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p9-1.webp",
+    "reinforcements": "1 女巫 + 1 锅炉 + 猎手",
+    "pdfPage": 9
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxWfr4mA-GgirYHbOk4Hcx",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p10-1.webp",
+    "reinforcements": "1 锅炉 + 1 冰人 + 1 猎手 + 21 弓箭手",
+    "pdfPage": 10
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxo3b3bl2QsYfbAVzpVXk6",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p11-1.webp",
+    "reinforcements": "2 冰人 + 1 锅炉 + 1 女巫",
+    "pdfPage": 11
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARQAAAAJWGGoTQWEHclnuAyzJGVS8",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p12-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫 + 1 猎手",
+    "pdfPage": 12
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARQAAAAJWGG2VhoUCr4WIKudzrze6",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p13-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫 + 1 猎手 或 2 冰人 + 1 锅炉 + 1 女巫",
+    "pdfPage": 13
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxo3nvKvpAqeHfV31l8ORD",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p14-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫 + 1 猎手 或 2 冰人 + 1 锅炉 + 1 女巫",
+    "pdfPage": 14
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAGQAAAALKBHt6KIk9aQqPun7tL7-c",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p15-1.webp",
+    "reinforcements": "锅炉 + 2 女巫 + 3 猎手",
+    "pdfPage": 15
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUwAAAAIH1q1kggKvPuv_6yDu0rAH",
+    "source": "https://t.me/clashwithwoc/3754",
+    "preview": "./layout-media/3754-p16-1.webp",
+    "reinforcements": "全猎手",
+    "pdfPage": 16
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHihpS8fvk8y9Ew0nZMvvS",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p2-1.webp",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHn1Mc7tW7leuKqmgXYwA3",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p3-1.webp",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHn25x-kFKqjD9aR_tNfxN",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p4-1.webp",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHvqxe-B8kJba5N025kKDx",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p5-1.webp",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKDSn9ggQizxpXM5mD5DRsD",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p6-1.webp",
+    "pdfPage": 6
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHyJPA0UzTu1w46a1m508w",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p7-1.webp",
+    "pdfPage": 7
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPgAAAAJlDS14PX9fp9oHo0eI_EXO",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p8-1.webp",
+    "pdfPage": 8
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIH-_bJ_RiS7NLbMluGJchQ",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p9-1.webp",
+    "pdfPage": 9
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIHga7ZBki2MxvmZrDc8mxN",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p10-1.webp",
+    "pdfPage": 10
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAgAAAAM06YikzHuFFK0MSYCxl_D6",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p11-1.webp",
+    "pdfPage": 11
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAQgAAAAJnGs0o7-af5rEmL5tNYThL",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p12-1.webp",
+    "pdfPage": 12
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIIhk9ZGzrE3pP85V-poqL_",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p13-1.webp",
+    "pdfPage": 13
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIIZlkdjARbdkgp_etIa_k7",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p14-1.webp",
+    "pdfPage": 14
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAIAAAAAK5J2uL3FluqgUdVA82DKOv",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p15-1.webp",
+    "pdfPage": 15
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIIQhJq8pOYVnits621Dp37",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p16-1.webp",
+    "pdfPage": 16
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIIQbvUc5uubZ8GHaNmhxe8",
+    "source": "https://t.me/clashwithwoc/3755",
+    "preview": "./layout-media/3755-p17-1.webp",
+    "pdfPage": 17
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVgAAAAH9ucZbmbZsKdyNQXbS7tNR",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p2-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 10 弓箭手 + 5 哥布林",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALMGuHNvubOC4eAdmMQr3mY",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p3-1.webp",
+    "reinforcements": "2 天狗",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAKQAAAAK7-IJL-KPRuMM4zOg3Rxs6",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p4-1.webp",
+    "reinforcements": "1 冰人 + 2 女巫 + 1 锅炉 + 3 哥布林",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIH41kixnVG9rsNBAlIudWG",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p5-1.webp",
+    "reinforcements": "4 冰人",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHAAAAALJvFu1WugeZUR5qyxbcFfx",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p6-1.webp",
+    "reinforcements": "2 冰人 + 1 锅炉 + 2 猎手",
+    "pdfPage": 6
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAMQAAAAKZXWQ6fAD8hURxyvtz2xSH",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p7-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 2 女巫 + 3 弓箭手",
+    "pdfPage": 7
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAQwAAAAJVYJTfgWt63R0LMxkRTj3x",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p8-1.webp",
+    "reinforcements": "1 冰人 + 45 弓箭手",
+    "pdfPage": 8
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAIgAAAALG2tVZGXqS_JQpnC1vSxiI",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p9-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 4 猎手 + 3 弓箭手",
+    "pdfPage": 9
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAADAAAAALiiQ-zj57NnyIkbiV_sJi5",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p10-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 3 猎手 + 9 弓箭手",
+    "pdfPage": 10
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAHAAAAALJ21BDmLSCGhhLzQB7WF79",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p11-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 4 猎手 + 3 哥布林",
+    "pdfPage": 11
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALMjm83n36qrjbVBMWkY9Gv",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p12-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 4 猎手 + 3 弓箭手",
+    "pdfPage": 12
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADgAAAALvWEF9rs9LGWUMI-H2EG0j",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p13-1.webp",
+    "reinforcements": "2 冰人 + 1 锅炉 + 2 猎手",
+    "pdfPage": 13
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAACgAAAAL6oLwOYy2V-J8F2lrcfaV7",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p14-1.webp",
+    "reinforcements": "2 冰人 + 1 锅炉 + 1 女巫",
+    "pdfPage": 14
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHwAAAALE9Kvad5TQ7peTg-X-PNh6",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p15-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 3 猎手 + 6 哥布林 + 3 弓箭手",
+    "pdfPage": 15
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAQQAAAAJlVYCfMT4IU_C5vp86_sSR",
+    "source": "https://t.me/clashwithwoc/3756",
+    "preview": "./layout-media/3756-p16-1.webp",
+    "reinforcements": "2 冰人 + 1 女巫 + 3 猎手",
+    "pdfPage": 16
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMv-y2_rzc3kUYK_bVItvjO",
+    "source": "https://t.me/clashwithwoc/3757",
+    "preview": "./layout-media/3757-1.webp",
+    "defenseImage": "./layout-media/3757-1-def.webp",
+    "trophies": -223
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAAFwAAAALMXAXoOLS7ILUz7klY3vZu",
+    "source": "https://t.me/clashwithwoc/3758",
+    "preview": "./layout-media/3758-p2-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKJsisnlO-AAc40Q-ski0IS",
+    "source": "https://t.me/clashwithwoc/3758",
+    "preview": "./layout-media/3758-p2-2.webp",
+    "reinforcements": "3 冰人 + 剩余 弓箭手",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKJsi0AkV4hwvCNuH0PuHMS",
+    "source": "https://t.me/clashwithwoc/3758",
+    "preview": "./layout-media/3758-p3-1.webp",
+    "reinforcements": "1 冰狗 + 1 冰人",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAASwAAAAIaDereKOQzkRrAhvboZT0g",
+    "source": "https://t.me/clashwithwoc/3758",
+    "preview": "./layout-media/3758-p4-1.webp",
+    "reinforcements": "1 猎手 + 1 女巫 + 1 锅炉 + 剩余 哥布林",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKJsi6a783JAwtv0uTgFPb3",
+    "source": "https://t.me/clashwithwoc/3758",
+    "preview": "./layout-media/3758-p5-1.webp",
+    "reinforcements": "1 锅炉 + 6 猎手",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAACAAAAAMEVzfB506XVy69MsseA5vw",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p2-1.webp",
+    "reinforcements": "天狗 + 锅炉 + 女巫",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAATAAAAAIa2y46rWvq8hlF1xPLCULe",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p3-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 1 猎手 + 9 弓箭手",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAABgAAAAMTveAiGSa20-Z2Ikz0jzaC",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p4-1.webp",
+    "reinforcements": "2 女巫 + 1 冰人 + 1 锅炉 + 3 弓箭手",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAQAAAAMvrzTJkXNg1uOvgtdFPveq",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p5-1.webp",
+    "reinforcements": "2 女巫 + 6 猎手",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPAAAAAJrPb_9IUsUNhgCnuffsObz",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p6-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 哥布林",
+    "pdfPage": 6
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADwAAAALxOjwdxwjJpbJhN1MzaF7m",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p7-1.webp",
+    "reinforcements": "3 猎手 + 1 锅炉 + 1 冰人",
+    "pdfPage": 7
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAGwAAAALIf9001-YSDFxTfEtS55eV",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p8-1.webp",
+    "reinforcements": "4 冰人",
+    "pdfPage": 8
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUwAAAAIHluNOlwwMggYGgFzj18a6",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p9-1.webp",
+    "reinforcements": "1 锅炉 + 1 女巫 + 4 猎手 + 弓箭手",
+    "pdfPage": 9
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVAAAAAIIrCWWcpKmuQY5TbZ_cZeK",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p10-1.webp",
+    "reinforcements": "2 冰人 + 1 女巫 + 3 猎手",
+    "pdfPage": 10
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAIgAAAALGeHSEfXB6xSIRJLMRd1RW",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p11-1.webp",
+    "reinforcements": "1 冰人 + 4 猎手 + 1 锅炉 + 弓箭手",
+    "pdfPage": 11
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAATAAAAAIa28JOWx0q3wYy643cWoSG",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p12-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 1 猎手 + 8 弓箭手",
+    "pdfPage": 12
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAIgAAAALGyzQMuwCZZJ936NHs5_5W",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p13-1.webp",
+    "reinforcements": "2 冰人 + 5 猎手",
+    "pdfPage": 13
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAAAAAAAM3AOXzOfW3DL1a-hxdXdhp",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p14-1.webp",
+    "reinforcements": "2 冰人 + 1 女巫 + 3 猎手",
+    "pdfPage": 14
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADQAAAALlF-JTTwUMSkXoufvadm3W",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p15-1.webp",
+    "reinforcements": "1 锅炉 + 2 冰人 + 1 女巫",
+    "pdfPage": 15
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAATAAAAAIaufyIiVRgdNUtmm9_G-CY",
+    "source": "https://t.me/clashwithwoc/3759",
+    "preview": "./layout-media/3759-p16-1.webp",
+    "reinforcements": "2 冰人 + 1 锅炉 + 1 猎手 + 6 弓箭手",
+    "pdfPage": 16
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVwAAAAH6wp5Ie5vDAdCQ8IB1Q4sP",
+    "source": "https://t.me/clashwithwoc/3760",
+    "preview": "./layout-media/3760-p2-1.webp",
+    "reinforcements": "1 冰人 + 1 冰狗",
+    "pdfPage": 2
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVwAAAAH6wp7GVcbO9tieI54hvdUV",
+    "source": "https://t.me/clashwithwoc/3760",
+    "preview": "./layout-media/3760-p3-1.webp",
+    "reinforcements": "3 冰人 + 剩余 哥布林",
+    "pdfPage": 3
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVwAAAAH6wpu3i8X-nD1wYomo-Y99",
+    "source": "https://t.me/clashwithwoc/3760",
+    "preview": "./layout-media/3760-p4-1.webp",
+    "reinforcements": "1 锅炉 + 6 猎手",
+    "pdfPage": 4
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVwAAAAH6wp0KnmA-NJyOv3RYEUtt",
+    "source": "https://t.me/clashwithwoc/3760",
+    "preview": "./layout-media/3760-p5-1.webp",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 剩余 哥布林",
+    "pdfPage": 5
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-02",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAALQAAAAKp_iepomGuls_wkUo3LqXJ",
+    "source": "https://t.me/clashwithwoc/3760",
+    "preview": "./layout-media/3760-p6-1.webp",
+    "reinforcements": "2 冰人 + 2 女巫 + 剩余 弓箭手",
+    "pdfPage": 6
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-03",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKDj4v9ocbkFLma0rLT9Mpy",
+    "source": "https://t.me/clashwithwoc/3766",
+    "preview": "./layout-media/3766-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-03",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAQAAAAMv-x-EDB6LgIcCEHuxSZhU",
+    "source": "https://t.me/clashwithwoc/3769",
+    "preview": "./layout-media/3769-1.webp",
+    "defenseImage": "./layout-media/3769-1-def.webp",
+    "trophies": -152
+  },
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-12-03",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARwAAAAJW83Oxqidf8SRQrC-0T8Xb",
+    "source": "https://t.me/clashwithwoc/3770",
+    "preview": "./layout-media/3770-1.webp",
+    "defenseImage": "./layout-media/3770-1-def.webp",
+    "trophies": 452,
+    "defensePlayed": 16,
+    "defenseLimit": 30,
+    "defenseActual": 241
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-03",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAUwAAAAIIDzfo2uS-olYGm7uiNTAC",
+    "source": "https://t.me/clashwithwoc/3771",
+    "preview": "./layout-media/3771-1.webp",
+    "defenseImage": "./layout-media/3771-1-def.webp",
+    "trophies": -204
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-04",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAIgAAAALHkPz8TlggM51vlrNqnBtC",
+    "source": "https://t.me/clashwithwoc/3774",
+    "preview": "./layout-media/3774-1.webp",
+    "defenseImage": "./layout-media/3774-1-def.webp",
+    "trophies": 408
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-04",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAASwAAAAIa_VSwAU0IWuAm6YZhJXUe",
+    "source": "https://t.me/clashwithwoc/3775",
+    "preview": "./layout-media/3775-1.webp",
+    "defenseImage": "./layout-media/3775-1-def.webp",
+    "trophies": -195
+  },
+  {
+    "townHall": 19,
+    "type": "war",
+    "updatedAt": "2026-12-05",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKDVko6JfZgeK25TiF18U4M",
+    "source": "https://t.me/clashwithwoc/3782",
+    "preview": "./layout-media/3782-1.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-05",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFQAAAALTt3FHpfNVyinYD542u-Cp",
+    "source": "https://t.me/clashwithwoc/3784",
+    "preview": "./layout-media/3784-1.webp",
+    "defenseImage": "./layout-media/3784-1-def.webp",
+    "rank": 123
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-05",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAMwAAAAKZuK4fQXscXpAXkDWXLYHI",
+    "source": "https://t.me/clashwithwoc/3785",
+    "preview": "./layout-media/3785-1.webp",
+    "defenseImage": "./layout-media/3785-1-def.webp",
+    "trophies": -206,
+    "defensePlayed": 4,
+    "defenseLimit": 8,
+    "defenseActual": -103
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-05",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALNYy2LRVgC3EdYimUI55QG",
+    "source": "https://t.me/clashwithwoc/3787",
+    "preview": "./layout-media/3787-1.webp",
+    "defenseImage": "./layout-media/3787-1-def.webp",
+    "trophies": -212
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUwAAAAIHORIeb7i0LsryRSH7KUEZ",
+    "source": "https://t.me/clashwithwoc/3789",
+    "preview": "./layout-media/3789-1.webp"
+  },
+  {
+    "townHall": 10,
+    "type": "war",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAKAAAAAKtcuLpWyM3QDX0ksybehvK",
+    "source": "https://t.me/clashwithwoc/3790",
+    "preview": "./layout-media/3790-1.webp"
+  },
+  {
+    "townHall": 11,
+    "type": "war",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKUK6FkdX6pqDX_477gHHDB",
+    "source": "https://t.me/clashwithwoc/3790",
+    "preview": "./layout-media/3790-2.webp"
+  },
+  {
+    "townHall": 12,
+    "type": "war",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAWAAAAAH_QHQbdcXHj466nSF-i4bU",
+    "source": "https://t.me/clashwithwoc/3790",
+    "preview": "./layout-media/3790-3.webp"
+  },
+  {
+    "townHall": 13,
+    "type": "war",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAKQAAAAK8yc-JOWFjS-T4oqRg5dRr",
+    "source": "https://t.me/clashwithwoc/3790",
+    "preview": "./layout-media/3790-4.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAFwAAAALNejp9OmVh1L6TkN2LyT1P",
+    "source": "https://t.me/clashwithwoc/3792",
+    "preview": "./layout-media/3792-1.webp",
+    "defenseImage": "./layout-media/3792-1-def.webp",
+    "trophies": 302,
+    "defensePlayed": 19,
+    "defenseLimit": 24,
+    "defenseActual": 239
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAJgAAAALMYv8IwsxSscRtpPkDCdek",
+    "source": "https://t.me/clashwithwoc/3793",
+    "preview": "./layout-media/3793-1.webp",
+    "defenseImage": "./layout-media/3793-1-def.webp",
+    "trophies": 371,
+    "defensePlayed": 20,
+    "defenseLimit": 24,
+    "defenseActual": 309
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-06",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAgAAAAM2A55w0t9yZ11x0JyruIeN",
+    "source": "https://t.me/clashwithwoc/3794",
+    "preview": "./layout-media/3794-1.webp",
+    "defenseImage": "./layout-media/3794-1-def.webp",
+    "trophies": 360,
+    "defensePlayed": 20,
+    "defenseLimit": 24,
+    "defenseActual": 300
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAMwAAAAKZqQjmQ06cZEmRhSFocBBV",
+    "source": "https://t.me/clashwithwoc/3795",
+    "preview": "./layout-media/3795-1.webp",
+    "defenseImage": "./layout-media/3795-1-def.webp",
+    "rank": 142
+  },
+  {
+    "townHall": 14,
+    "type": "war",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAATAAAAAIZrj-nLH-eFzhu5qIAQq8u",
+    "source": "https://t.me/clashwithwoc/3796",
+    "preview": "./layout-media/3796-1.webp"
+  },
+  {
+    "townHall": 15,
+    "type": "war",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKgAAAAKqkWk5QLegrQDDwcPg7Ee1",
+    "source": "https://t.me/clashwithwoc/3796",
+    "preview": "./layout-media/3796-2.webp"
+  },
+  {
+    "townHall": 16,
+    "type": "war",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAVQAAAAII3xvSq66yOSaTAQNIW12L",
+    "source": "https://t.me/clashwithwoc/3796",
+    "preview": "./layout-media/3796-3.webp"
+  },
+  {
+    "townHall": 17,
+    "type": "war",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAKwAAAAKrjvc6WeSHmFaE9Mj2Jear",
+    "source": "https://t.me/clashwithwoc/3796",
+    "preview": "./layout-media/3796-4.webp"
+  },
+  {
+    "townHall": 18,
+    "type": "war",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKJ40C72HHRR5kBpHxsOV3q",
+    "source": "https://t.me/clashwithwoc/3796",
+    "preview": "./layout-media/3796-5.webp"
+  },
+  {
+    "townHall": 19,
+    "type": "legend3",
+    "updatedAt": "2026-12-07",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAgAAAAM2A7RY8CrWzOMqIuHA9zKr",
+    "source": "https://t.me/clashwithwoc/3798",
+    "preview": "./layout-media/3798-1.webp",
+    "defenseImage": "./layout-media/3798-1-def.webp",
+    "trophies": 379,
+    "defensePlayed": 19,
+    "defenseLimit": 24,
+    "defenseActual": 300
+  },
+  {
+    "townHall": 19,
+    "type": "legend1",
+    "updatedAt": "2026-12-08",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAARAAAAAJU8c9vv2SEnGE1GWZtQR9C",
+    "source": "https://t.me/clashwithwoc/3802",
+    "preview": "./layout-media/3802-1.webp",
+    "defenseImage": "./layout-media/3802-1-def.webp",
+    "rank": 18
+  }
+]

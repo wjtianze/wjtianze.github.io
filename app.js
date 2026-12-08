@@ -1,3 +1,5 @@
+import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js';
+
 const types = {
   legend1: '传奇一',
   legend2: '传奇二',
@@ -63,12 +65,22 @@ function normalizeBase(record) {
   const isLegend = legendTypes.includes(record.type);
   const trophies = record.trophies;
   const rank = record.rank;
+  const limits = { legend1: 8, legend2: 30, legend3: 24 };
+  const maximum = limits[record.type];
+  const played = record.defensePlayed;
+  const actual = record.defenseActual;
+  const estimated = Number.isSafeInteger(played) && played > 0 && played < maximum &&
+    record.defenseLimit === maximum && Number.isSafeInteger(actual);
+  const source = safeUrl(record.source);
   return {
     townHall: record.townHall,
     type: record.type,
     updatedAt: record.updatedAt,
     season: validMonth(record.season) ? record.season : record.updatedAt.slice(0, 7),
     link: link.href,
+    source: source?.hostname === 't.me' ? source.href : undefined,
+    pdfPage: Number.isSafeInteger(record.pdfPage) && record.pdfPage > 0 ? record.pdfPage : undefined,
+    estimate: estimated ? { played, actual, maximum } : undefined,
     preview: safeUrl(record.preview)?.href,
     defenseImage: isLegend ? safeUrl(record.defenseImage)?.href : undefined,
     trophies: isLegend && Number.isSafeInteger(trophies) && (record.type === 'legend1' ? trophies <= 0 : trophies >= 0) ? trophies : undefined,
@@ -188,10 +200,10 @@ function renderCard(base) {
   if (base.preview) {
     const a = openLink(base.preview, 'preview');
     const img = node('img');
-    img.src = base.preview;
     img.alt = name + '阵型预览';
     img.loading = 'lazy';
     a.append(img);
+    bindLayoutImage(a, base.preview, img);
     card.append(a);
   }
 
@@ -206,7 +218,11 @@ function renderCard(base) {
   const stats = node('div', 'stats');
   if (Number.isInteger(base.trophies)) {
     const metric = node('div');
-    metric.append(node('span', '', '防守杯数 '), node('strong', '', base.trophies));
+    metric.append(node('span', '', '防守杯数 '), node('strong', '', (base.estimate ? '约 ' : '') + base.trophies));
+    if (base.estimate) {
+      const { played, actual, maximum } = base.estimate;
+      metric.append(node('small', 'estimate', '实测 ' + actual + ' · ' + played + '/' + maximum + ' 刀'));
+    }
     stats.append(metric);
   }
   if (Number.isInteger(base.rank)) {
@@ -214,7 +230,11 @@ function renderCard(base) {
     metric.append(node('span', '', '世界排名 '), node('strong', '', '#' + base.rank));
     stats.append(metric);
   }
-  if (base.defenseImage) stats.append(openLink(base.defenseImage, 'evidence', '查看战绩图 ↗'));
+  if (base.defenseImage) {
+    const evidence = openLink(base.defenseImage, 'evidence', '查看战绩图 ↗');
+    bindLayoutImage(evidence, base.defenseImage);
+    stats.append(evidence);
+  }
   if (stats.childElementCount) body.append(stats);
 
   if (base.reinforcements) {
@@ -228,6 +248,7 @@ function renderCard(base) {
   copy.type = 'button';
   copy.addEventListener('click', () => copyLink(base.link));
   actions.append(openLink(base.link, 'action primary', '打开阵型 ↗'), copy);
+  if (base.source) actions.append(openLink(base.source, 'evidence', base.pdfPage ? '原帖 · PDF 第 ' + base.pdfPage + ' 页 ↗' : '原帖 ↗'));
   body.append(actions);
   card.append(body);
   return card;
@@ -239,6 +260,7 @@ function reset() {
 }
 
 function render() {
+  resetImageObserver();
   const matches = bases.filter((base) => matchesFilters(base));
   const filtered = Boolean(state.level || state.type || state.season);
   $('filters').hidden = !bases.length;
@@ -266,7 +288,7 @@ async function init() {
   buildChips($('levels'), 'level', [['', '全部'], ...hallLevels.map((n) => [String(n), String(n)])]);
   buildChips($('types'), 'type', [['', '全部'], ...Object.entries(types)]);
   try {
-    const response = await fetch('./bases.json');
+    const [response] = await Promise.all([fetch('./bases.json'), loadImageIndex()]);
     if (!response.ok) throw new Error('Failed to load bases');
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('Invalid base list');
