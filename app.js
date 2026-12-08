@@ -1,0 +1,251 @@
+const types = {
+  legend1: '传奇一',
+  legend2: '传奇二',
+  legend3: '传奇三',
+  war: '部落战/联赛',
+};
+const hallLevels = Array.from({ length: 16 }, (_, i) => i + 4);
+const legendTypes = ['legend1', 'legend2', 'legend3'];
+const state = { level: '', type: '', season: '', sort: 'newest' };
+const $ = (id) => document.getElementById(id);
+const results = $('results');
+const season = $('season');
+const sort = $('sort');
+let bases = [];
+let toastTimer;
+
+function node(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function buildChips(element, field, options) {
+  for (const [value, label] of options) {
+    const chip = node('button', 'chip', label);
+    chip.type = 'button';
+    chip.dataset.value = value;
+    if (field === 'level' && value) chip.setAttribute('aria-label', value + '本');
+    chip.addEventListener('click', () => {
+      state[field] = value;
+      render();
+    });
+    element.append(chip);
+  }
+}
+
+function validMonth(value) {
+  return typeof value === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(value);
+}
+
+function validDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(value + 'T00:00:00Z');
+  return Number.isFinite(+date) && date.toISOString().slice(0, 10) === value;
+}
+
+function safeUrl(value) {
+  if (typeof value !== 'string' || !value.trim()) return null;
+  try {
+    const url = new URL(value, document.baseURI);
+    return ['http:', 'https:'].includes(url.protocol) ? url : null;
+  } catch {
+    return null;
+  }
+}
+
+function normalizeBase(record) {
+  if (!record || !hallLevels.includes(record.townHall) || !Object.hasOwn(types, record.type) || !validDate(record.updatedAt)) return null;
+  const link = safeUrl(record.link);
+  if (!link || link.protocol !== 'https:' || link.hostname !== 'link.clashofclans.com' ||
+      link.searchParams.get('action') !== 'OpenLayout' || !link.searchParams.get('id')) return null;
+  const isLegend = legendTypes.includes(record.type);
+  const trophies = record.trophies;
+  const rank = record.rank;
+  return {
+    townHall: record.townHall,
+    type: record.type,
+    updatedAt: record.updatedAt,
+    season: validMonth(record.season) ? record.season : record.updatedAt.slice(0, 7),
+    link: link.href,
+    preview: safeUrl(record.preview)?.href,
+    defenseImage: isLegend ? safeUrl(record.defenseImage)?.href : undefined,
+    trophies: isLegend && Number.isSafeInteger(trophies) && (record.type === 'legend1' ? trophies <= 0 : trophies >= 0) ? trophies : undefined,
+    rank: record.type === 'legend1' && Number.isSafeInteger(rank) && rank > 0 ? rank : undefined,
+    reinforcements: typeof record.reinforcements === 'string' ? record.reinforcements.trim() : '',
+  };
+}
+
+function loadMonths() {
+  const months = new Set(bases.map((base) => base.season));
+  const today = new Date();
+  for (let i = 0; i < 12; i++) {
+    const month = new Date(today.getFullYear(), today.getMonth() - i, 1);
+    months.add(month.getFullYear() + '-' + String(month.getMonth() + 1).padStart(2, '0'));
+  }
+  for (const value of [...months].sort().reverse()) {
+    const [year, month] = value.split('-');
+    season.add(new Option(year + '年' + Number(month) + '月', value));
+  }
+}
+
+function compare(a, b) {
+  const byDate = b.updatedAt.localeCompare(a.updatedAt);
+  if (state.sort === 'oldest') return -byDate;
+  if (state.sort === 'rank') return (a.rank ?? Infinity) - (b.rank ?? Infinity) || byDate;
+  if (state.sort === 'trophies') {
+    const hasA = Number.isInteger(a.trophies);
+    const hasB = Number.isInteger(b.trophies);
+    if (hasA !== hasB) return hasB - hasA;
+    if (hasA) {
+      const byLeague = legendTypes.indexOf(a.type) - legendTypes.indexOf(b.type);
+      return byLeague || b.trophies - a.trophies || byDate;
+    }
+  }
+  return byDate;
+}
+
+function showStatus(title, description, buttonLabel, handler) {
+  const content = $('status-template').content.cloneNode(true);
+  content.querySelector('h3').textContent = title;
+  content.querySelector('p').textContent = description;
+  if (buttonLabel) {
+    const button = content.querySelector('button');
+    button.hidden = false;
+    button.textContent = buttonLabel;
+    button.addEventListener('click', handler);
+  }
+  results.replaceChildren(content);
+}
+
+function openLink(url, className, label) {
+  const a = node('a', className, label);
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+
+function notify(message) {
+  const toast = $('toast');
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 2400);
+}
+
+async function copyLink(url) {
+  try {
+    await navigator.clipboard.writeText(url);
+    notify('阵型链接已复制');
+  } catch {
+    window.prompt('复制阵型链接', url);
+  }
+}
+
+function renderCard(base) {
+  const card = node('article', 'card');
+  const name = base.townHall + '本 · ' + types[base.type];
+  card.setAttribute('aria-label', name);
+  if (base.preview) {
+    const a = openLink(base.preview, 'preview');
+    const img = node('img');
+    img.src = base.preview;
+    img.alt = name + '阵型预览';
+    img.loading = 'lazy';
+    a.append(img);
+    card.append(a);
+  }
+
+  const body = node('div', 'card-body');
+  const meta = node('div', 'card-meta');
+  const time = node('time', '', base.updatedAt);
+  time.dateTime = base.updatedAt;
+  time.title = '更新时间';
+  meta.append(node('strong', 'pill', base.townHall + '本'), node('span', 'pill', types[base.type]), time);
+  body.append(meta);
+
+  const stats = node('div', 'stats');
+  if (Number.isInteger(base.trophies)) {
+    const metric = node('div');
+    metric.append(node('span', '', '防守杯数 '), node('strong', '', base.trophies));
+    stats.append(metric);
+  }
+  if (Number.isInteger(base.rank)) {
+    const metric = node('div');
+    metric.append(node('span', '', '世界排名 '), node('strong', '', '#' + base.rank));
+    stats.append(metric);
+  }
+  if (base.defenseImage) stats.append(openLink(base.defenseImage, 'evidence', '查看战绩图 ↗'));
+  if (stats.childElementCount) body.append(stats);
+
+  if (base.reinforcements) {
+    const cc = node('p', 'reinforcements');
+    cc.append(node('b', '', '部落城堡援军'), document.createTextNode(base.reinforcements));
+    body.append(cc);
+  }
+
+  const actions = node('div', 'card-actions');
+  const copy = node('button', 'action secondary', '复制链接');
+  copy.type = 'button';
+  copy.addEventListener('click', () => copyLink(base.link));
+  actions.append(openLink(base.link, 'action primary', '打开阵型 ↗'), copy);
+  body.append(actions);
+  card.append(body);
+  return card;
+}
+
+function reset() {
+  Object.assign(state, { level: '', type: '', season: '', sort: 'newest' });
+  render();
+}
+
+function render() {
+  for (const [id, field] of [['levels', 'level'], ['types', 'type']]) {
+    for (const button of $(id).children) button.setAttribute('aria-pressed', String(button.dataset.value === state[field]));
+  }
+  season.value = state.season;
+  sort.value = state.sort;
+  const filtered = Boolean(state.level || state.type || state.season);
+  $('reset').hidden = !filtered && state.sort === 'newest';
+  const matches = bases.filter((base) =>
+    (!state.level || base.townHall === Number(state.level)) &&
+    (!state.type || base.type === state.type) &&
+    (!state.season || base.season === state.season)
+  ).sort(compare);
+  $('result-count').textContent = matches.length + ' 套阵型';
+  if (!matches.length) {
+    if (bases.length) showStatus('没有符合条件的阵型', '试试其他本级、类型或赛季。', '清除筛选', reset);
+    else showStatus('阵型库暂时为空', '目前还没有收录阵型。');
+    return;
+  }
+  const cards = node('div', 'cards');
+  cards.append(...matches.map(renderCard));
+  results.replaceChildren(cards);
+}
+
+async function init() {
+  buildChips($('levels'), 'level', [['', '全部'], ...hallLevels.map((n) => [String(n), String(n)])]);
+  buildChips($('types'), 'type', [['', '全部'], ...Object.entries(types)]);
+  try {
+    const response = await fetch('./bases.json');
+    if (!response.ok) throw new Error('Failed to load bases');
+    const data = await response.json();
+    if (!Array.isArray(data)) throw new Error('Invalid base list');
+    bases = data.map(normalizeBase).filter(Boolean);
+    loadMonths();
+    season.addEventListener('change', () => { state.season = season.value; render(); });
+    sort.addEventListener('change', () => { state.sort = sort.value; render(); });
+    $('reset').addEventListener('click', reset);
+    render();
+  } catch {
+    $('result-count').textContent = '加载失败';
+    $('filters').querySelectorAll('button, select').forEach((el) => { el.disabled = true; });
+    showStatus('阵型库加载失败', '请刷新页面重试。', '刷新页面', () => location.reload());
+  } finally {
+    results.setAttribute('aria-busy', 'false');
+  }
+}
+
+init();
