@@ -20,7 +20,7 @@ main.shell{flex:1;padding-top:clamp(16px,3vh,30px)}
 .section-heading{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
 .section-heading h2{font-family:var(--serif);font-size:25px;letter-spacing:.075em;margin:0;line-height:1.2}
 .section-heading span{font-size:13px;color:var(--muted)}
-.filters{padding:3px 22px;background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.filters{position:sticky;top:0;z-index:2;max-height:65svh;overflow:auto;padding:3px 22px;background:var(--paper);border:1px solid var(--line);border-radius:13px}
 .filter-row{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:baseline;gap:12px;padding:10px 0}
 .filter-row:not([hidden])~.filter-row{border-top:1px solid #eae4d6}
 .filter-label{font-size:13px;font-weight:800;white-space:nowrap}
