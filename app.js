@@ -296,7 +296,7 @@ function render() {
 
 async function readBases(stamp) {
   const url = new URL('./bases.json', document.baseURI);
-  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '12');
+  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '13');
   const response = await fetch(url, stamp ? { cache: 'no-store' } : undefined);
   if (!response.ok) throw new Error('Failed to load bases');
   const source = await response.text();
@@ -306,14 +306,35 @@ async function readBases(stamp) {
   return { source, records: data.map(normalizeBase).filter(Boolean) };
 }
 
+async function reloadUpdatedPage(stamp) {
+  const url = new URL(location.href);
+  url.searchParams.set('refresh', stamp);
+  try {
+    const response = await fetch(url, { cache: 'no-store' });
+    if (!response.ok) return false;
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const source = page.querySelector('script[type="module"][src]')?.getAttribute('src');
+    if (!source) return false;
+    const latestModule = new URL(source, url);
+    const currentModule = new URL(import.meta.url);
+    if (latestModule.origin !== currentModule.origin || latestModule.pathname !== currentModule.pathname ||
+        !(Number(latestModule.searchParams.get('v')) > Number(currentModule.searchParams.get('v')))) return false;
+    location.replace(url);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 async function loadLibrary(manual = false) {
   if (results.getAttribute('aria-busy') === 'true' && manual && refresh.disabled) return;
   refresh.disabled = true;
   results.setAttribute('aria-busy', 'true');
   if (manual) refreshLabel.textContent = '刷新中';
   try {
-    const previous = new Set(bases.map((base) => new URL(base.link).searchParams.get('id')));
     const stamp = manual ? String(Date.now()) : undefined;
+    if (stamp && await reloadUpdatedPage(stamp)) return;
+    const previous = new Set(bases.map((base) => new URL(base.link).searchParams.get('id')));
     const { source, records } = await readBases(stamp);
     const imageIndexChanged = await loadImageIndex(stamp);
     if (manual && imageIndexChanged === null) throw new Error('Failed to refresh image index');
