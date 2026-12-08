@@ -898,7 +898,8 @@
     "source": "https://t.me/clashwithwoc/3754",
     "preview": "./layout-media/3754-p3-1.webp",
     "reinforcements": "1 锅炉 + 1 冰人 + 2 女巫 + 猎手",
-    "pdfPage": 3
+    "pdfPage": 3,
+    "reinforcementNote": "剩 3 格，无法按原配法补齐猎手"
   },
   {
     "townHall": 19,
@@ -927,7 +928,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAWgAAAAH-cxoBsXDWO94SkOFZASIT",
     "source": "https://t.me/clashwithwoc/3754",
     "preview": "./layout-media/3754-p6-1.webp",
-    "reinforcements": "1 锅炉 + 1 女巫 + 1 冰人 + 剩余 弓箭手",
+    "reinforcements": "1 锅炉 + 1 女巫 + 1 冰人 + 15 弓箭手",
     "pdfPage": 6
   },
   {
@@ -957,7 +958,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAIwAAAALGZ1rNJXYIIKvYiZSWJNdx",
     "source": "https://t.me/clashwithwoc/3754",
     "preview": "./layout-media/3754-p9-1.webp",
-    "reinforcements": "1 女巫 + 1 锅炉 + 猎手",
+    "reinforcements": "1 女巫 + 1 锅炉 + 5 猎手",
     "pdfPage": 9
   },
   {
@@ -1017,7 +1018,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAGQAAAALKBHt6KIk9aQqPun7tL7-c",
     "source": "https://t.me/clashwithwoc/3754",
     "preview": "./layout-media/3754-p15-1.webp",
-    "reinforcements": "锅炉 + 2 女巫 + 3 猎手",
+    "reinforcements": "1 锅炉 + 2 女巫 + 3 猎手",
     "pdfPage": 15
   },
   {
@@ -1027,7 +1028,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUwAAAAIH1q1kggKvPuv_6yDu0rAH",
     "source": "https://t.me/clashwithwoc/3754",
     "preview": "./layout-media/3754-p16-1.webp",
-    "reinforcements": "全猎手",
+    "reinforcements": "10 猎手",
     "pdfPage": 16
   },
   {
@@ -1351,7 +1352,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAANAAAAAKJsisnlO-AAc40Q-ski0IS",
     "source": "https://t.me/clashwithwoc/3758",
     "preview": "./layout-media/3758-p2-2.webp",
-    "reinforcements": "3 冰人 + 剩余 弓箭手",
+    "reinforcements": "3 冰人 + 10 弓箭手",
     "pdfPage": 2
   },
   {
@@ -1371,7 +1372,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAASwAAAAIaDereKOQzkRrAhvboZT0g",
     "source": "https://t.me/clashwithwoc/3758",
     "preview": "./layout-media/3758-p4-1.webp",
-    "reinforcements": "1 猎手 + 1 女巫 + 1 锅炉 + 剩余 哥布林",
+    "reinforcements": "1 猎手 + 1 女巫 + 1 锅炉 + 19 哥布林",
     "pdfPage": 4
   },
   {
@@ -1391,7 +1392,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAACAAAAAMEVzfB506XVy69MsseA5vw",
     "source": "https://t.me/clashwithwoc/3759",
     "preview": "./layout-media/3759-p2-1.webp",
-    "reinforcements": "天狗 + 锅炉 + 女巫",
+    "reinforcements": "1 天狗 + 1 锅炉 + 1 女巫",
     "pdfPage": 2
   },
   {
@@ -1431,7 +1432,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPAAAAAJrPb_9IUsUNhgCnuffsObz",
     "source": "https://t.me/clashwithwoc/3759",
     "preview": "./layout-media/3759-p6-1.webp",
-    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 哥布林",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 15 哥布林",
     "pdfPage": 6
   },
   {
@@ -1461,7 +1462,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAUwAAAAIHluNOlwwMggYGgFzj18a6",
     "source": "https://t.me/clashwithwoc/3759",
     "preview": "./layout-media/3759-p9-1.webp",
-    "reinforcements": "1 锅炉 + 1 女巫 + 4 猎手 + 弓箭手",
+    "reinforcements": "1 锅炉 + 1 女巫 + 4 猎手 + 6 弓箭手",
     "pdfPage": 9
   },
   {
@@ -1481,7 +1482,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAIgAAAALGeHSEfXB6xSIRJLMRd1RW",
     "source": "https://t.me/clashwithwoc/3759",
     "preview": "./layout-media/3759-p11-1.webp",
-    "reinforcements": "1 冰人 + 4 猎手 + 1 锅炉 + 弓箭手",
+    "reinforcements": "1 冰人 + 4 猎手 + 1 锅炉 + 3 弓箭手",
     "pdfPage": 11
   },
   {
@@ -1551,7 +1552,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVwAAAAH6wp7GVcbO9tieI54hvdUV",
     "source": "https://t.me/clashwithwoc/3760",
     "preview": "./layout-media/3760-p3-1.webp",
-    "reinforcements": "3 冰人 + 剩余 哥布林",
+    "reinforcements": "3 冰人 + 10 哥布林",
     "pdfPage": 3
   },
   {
@@ -1571,7 +1572,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVwAAAAH6wp0KnmA-NJyOv3RYEUtt",
     "source": "https://t.me/clashwithwoc/3760",
     "preview": "./layout-media/3760-p5-1.webp",
-    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 剩余 哥布林",
+    "reinforcements": "1 冰人 + 1 锅炉 + 1 女巫 + 10 哥布林",
     "pdfPage": 5
   },
   {
@@ -1581,7 +1582,7 @@
     "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAALQAAAAKp_iepomGuls_wkUo3LqXJ",
     "source": "https://t.me/clashwithwoc/3760",
     "preview": "./layout-media/3760-p6-1.webp",
-    "reinforcements": "2 冰人 + 2 女巫 + 剩余 弓箭手",
+    "reinforcements": "2 冰人 + 2 女巫 + 1 弓箭手",
     "pdfPage": 6
   },
   {

@@ -7,8 +7,8 @@
   <meta name="description" content="按大本营、联赛和赛季查找部落冲突阵型，复制阵型链接，查看防守战绩和援军推荐。">
   <title>部落阵型库 · Clash of Clans</title>
   <link rel="icon" href="./assets/town-hall-18.webp" type="image/webp">
-  <link rel="stylesheet" href="./style.css?v=7">
-  <script type="module" src="./app.js?v=6"></script>
+  <link rel="stylesheet" href="./style.css?v=8">
+  <script type="module" src="./app.js?v=8"></script>
 </head>
 <body>
   <header class="masthead">
@@ -22,18 +22,20 @@
   </header>
   <main class="shell">
     <section class="library" id="library" aria-labelledby="library-title">
-      <div class="section-heading"><h2 id="library-title">全部阵型</h2><span id="result-count" aria-live="polite">正在加载</span></div>
-      <form class="filters" id="filters" hidden>
-        <div class="filter-row"><span class="filter-label" id="levels-label">大本营</span><div class="chips levels" id="levels" role="group" aria-labelledby="levels-label"></div></div>
-        <div class="filter-row"><span class="filter-label" id="types-label">阵型类型</span><div class="chips" id="types" role="group" aria-labelledby="types-label"></div></div>
-        <div class="filter-row filter-last">
-          <label class="filter-label" id="season-label" for="season">赛季</label>
-          <div class="selects"><select id="season" name="season"><option value="">全部赛季</option></select>
-            <label class="sort" id="sort-control"><span>排序</span><select id="sort" name="sort"><option value="newest">更新时间 · 最新</option><option value="trophies">防守杯数 · 最佳</option><option value="rank">世界排名 · 最佳</option></select></label>
-            <button class="reset" id="reset" type="button" hidden>清除筛选</button>
+      <div class="library-toolbar">
+        <div class="section-heading"><h2 id="library-title">全部阵型</h2><span id="result-count" aria-live="polite">正在加载</span></div>
+        <form class="filters" id="filters" hidden>
+          <div class="filter-row"><span class="filter-label" id="levels-label">大本营</span><div class="chips levels" id="levels" role="group" aria-labelledby="levels-label"></div></div>
+          <div class="filter-row"><span class="filter-label" id="types-label">阵型类型</span><div class="chips" id="types" role="group" aria-labelledby="types-label"></div></div>
+          <div class="filter-row filter-last">
+            <label class="filter-label" id="season-label" for="season">赛季</label>
+            <div class="selects"><select id="season" name="season"><option value="">全部赛季</option></select>
+              <label class="sort" id="sort-control"><span>排序</span><select id="sort" name="sort"><option value="newest">更新时间 · 最新</option><option value="trophies">防守杯数 · 最佳</option><option value="rank">世界排名 · 最佳</option></select></label>
+              <button class="reset" id="reset" type="button" hidden>清除筛选</button>
+            </div>
           </div>
-        </div>
-      </form>
+        </form>
+      </div>
       <div id="results" class="results" aria-busy="true"></div>
       <noscript><p class="status">请启用 JavaScript 以浏览阵型。</p></noscript>
     </section>

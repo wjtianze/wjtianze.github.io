@@ -86,6 +86,7 @@ function normalizeBase(record) {
     trophies: isLegend && Number.isSafeInteger(trophies) && (record.type === 'legend1' ? trophies <= 0 : trophies >= 0) ? trophies : undefined,
     rank: record.type === 'legend1' && Number.isSafeInteger(rank) && rank > 0 ? rank : undefined,
     reinforcements: typeof record.reinforcements === 'string' ? record.reinforcements.trim() : '',
+    reinforcementNote: typeof record.reinforcementNote === 'string' ? record.reinforcementNote.trim() : '',
   };
 }
 
@@ -240,6 +241,7 @@ function renderCard(base) {
   if (base.reinforcements) {
     const cc = node('p', 'reinforcements');
     cc.append(node('b', '', '部落城堡援军'), document.createTextNode(base.reinforcements));
+    if (base.reinforcementNote) cc.append(node('small', 'reinforcement-note', base.reinforcementNote));
     body.append(cc);
   }
 
