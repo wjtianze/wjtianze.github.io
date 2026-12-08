@@ -1,10 +1,12 @@
-import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=11';
+import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=14';
+import { openLayoutShare } from './layout-share.js?v=14';
 
 const types = {
   legend1: '传奇一',
   legend2: '传奇二',
   legend3: '传奇三',
   war: '部落战/联赛',
+  esports: '电竞',
 };
 const hallLevels = Array.from({ length: 16 }, (_, i) => 19 - i);
 const legendTypes = ['legend1', 'legend2', 'legend3'];
@@ -257,7 +259,10 @@ function renderCard(base) {
   const copy = node('button', 'action secondary', '复制链接');
   copy.type = 'button';
   copy.addEventListener('click', () => copyLink(base.link));
-  actions.append(openLink(base.link, 'action primary', '打开阵型 ↗'), copy);
+  const share = node('button', 'action secondary', '分享图');
+  share.type = 'button';
+  share.addEventListener('click', () => openLayoutShare(base, types[base.type]));
+  actions.append(openLink(base.link, 'action primary', '打开阵型 ↗'), copy, share);
   if (base.source) actions.append(openLink(base.source, 'evidence', base.pdfPage ? '原帖 · PDF 第 ' + base.pdfPage + ' 页 ↗' : '原帖 ↗'));
   body.append(actions);
   card.append(body);
@@ -296,7 +301,7 @@ function render() {
 
 async function readBases(stamp) {
   const url = new URL('./bases.json', document.baseURI);
-  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '13');
+  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '14');
   const response = await fetch(url, stamp ? { cache: 'no-store' } : undefined);
   if (!response.ok) throw new Error('Failed to load bases');
   const source = await response.text();

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#272423">
-  <meta name="description" content="按大本营、联赛和赛季查找部落冲突阵型，复制阵型链接，查看防守战绩和援军推荐。">
+  <meta name="description" content="按大本营、阵型类型和赛季查找部落冲突阵型，浏览电竞阵型、查看防守战绩和复制链接。">
   <title>部落阵型库 · Clash of Clans</title>
   <link rel="icon" href="./assets/town-hall-18.webp" type="image/webp">
-  <link rel="stylesheet" href="./style.css?v=11">
+  <link rel="stylesheet" href="./style.css?v=14">
   <!-- Bump the module URL on frontend releases so open clients can detect the update. -->
-  <script type="module" src="./app.js?v=13"></script>
+  <script type="module" src="./app.js?v=14"></script>
 </head>
 <body>
   <header class="masthead">
@@ -47,5 +47,18 @@
   <footer class="shell footer"><span>部落阵型库</span><a href="https://supercell.com/en/fan-content-policy/cnt/">玩家作品，未经 Supercell 认可</a></footer>
   <template id="status-template"><div class="status"><img src="./assets/town-hall-16.webp" alt="" width="48" height="48"><h3></h3><p></p><button type="button" class="action secondary" hidden></button></div></template>
   <p class="toast" id="toast" role="status" hidden></p>
+  <dialog class="share-dialog" id="layout-share" aria-labelledby="share-heading">
+    <div class="share-heading">
+      <h2 id="share-heading">分享阵型</h2>
+      <form method="dialog"><button class="action secondary">关闭</button></form>
+    </div>
+    <p id="share-status" role="status"></p>
+    <img class="share-preview" id="share-preview" alt="含阵型信息和游戏链接二维码的分享图" hidden>
+    <div class="share-actions" id="share-actions" hidden>
+      <a class="action primary" id="share-download" download>下载图片</a>
+      <button type="button" class="action secondary" id="share-native" hidden>分享图片</button>
+      <button type="button" class="action secondary" id="share-copy" hidden>复制图片</button>
+    </div>
+  </dialog>
 </body>
 </html>

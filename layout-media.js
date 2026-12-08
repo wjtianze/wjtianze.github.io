@@ -91,3 +91,8 @@ export function bindLayoutImage(link, url, img) {
     load();
   }
 }
+
+export async function resolveLayoutImage(url) {
+  const range = url.startsWith(folder.href) && index[url.slice(folder.href.length)];
+  return Array.isArray(range) ? imageUrl(url, range) : url;
+}

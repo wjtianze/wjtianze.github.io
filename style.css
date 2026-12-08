@@ -63,8 +63,8 @@ select{cursor:pointer;max-width:100%}
   .filter-row{grid-template-columns:57px minmax(0,1fr);gap:7px;padding-block:8px}
   .chips{min-width:0;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:3px;margin:-3px}
   .chips .chip{flex:none;white-space:nowrap}
-  .type-filter .chips{grid-column:1/-1;overflow:visible;margin:0;padding:0}
-  .type-filter .chip{flex:1 0 auto;padding-inline:4px;font-size:clamp(10px,3.5vw,12px)}
+  .type-filter .chips{grid-column:1/-1;flex-wrap:wrap;overflow:visible;margin:0;padding:0}
+  .type-filter .chip{flex:1 0 auto;padding-inline:4px;font-size:clamp(11px,3.5vw,12px);min-height:36px}
   .chip,select{min-height:32px;padding:3px 7px}
   .levels .chip:not(:first-child){min-width:29px;padding-inline:5px}
   .selects{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5px}
@@ -87,6 +87,10 @@ select{cursor:pointer;max-width:100%}
   .status img{width:29px;height:29px}
   .footer{gap:4px 7px;padding-block:6px;font-size:11px}
 }
+@media(max-width:350px){
+  .type-filter .chips{gap:3px}
+  .type-filter .chip{padding-inline:3px;font-size:11px}
+}
 
 .estimate{display:block;color:var(--muted);font-size:12px}
 
@@ -97,3 +101,12 @@ select{cursor:pointer;max-width:100%}
 .refresh-button:hover{background:#4b3d31}
 .refresh-button:disabled{cursor:default;opacity:.68}
 @media(max-width:440px){.masthead-tools>.masthead-art{display:none}}
+
+.share-dialog{width:min(560px,calc(100% - 24px));max-height:calc(100svh - 24px);padding:0 14px 14px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:13px}
+.share-dialog::backdrop{background:#25201bc4}
+.share-heading{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;background:var(--paper)}
+.share-heading h2{font:700 19px var(--serif);margin:0}
+#share-status{margin:0 0 9px;font-size:13px;color:var(--muted)}
+#share-status:empty{display:none}
+.share-preview{display:block;width:100%;height:auto;border-radius:7px}
+.share-actions{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:7px;padding-top:10px;background:var(--paper)}
