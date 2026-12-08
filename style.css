@@ -1,6 +1,7 @@
 @font-face{font-family:"Layout Heading";src:url("./assets/heading-serif.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
 :root{color-scheme:light;--ink:#292522;--muted:#675d55;--paper:#fffdf8;--sand:#f4efe7;--line:#e0d5c8;--accent:#80503b;--masthead-height:61px;--sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;--serif:"Layout Heading","Noto Serif CJK SC","Songti SC",SimSun,serif}
 *{box-sizing:border-box}
+html,body,.filters,.levels,dialog{touch-action:pan-x pan-y}
 [hidden]{display:none!important}
 body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:15px/1.55 var(--sans)}
 button,select{font:inherit;color:inherit}

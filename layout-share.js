@@ -74,9 +74,10 @@ async function createShareImage(base, type) {
     ctx.fillText(value, x, y);
   };
 
+  const metrics = [];
+  if (base.trophies !== undefined) metrics.push('防守杯数 ' + (base.estimate ? '约 ' : '') + base.trophies);
+  if (base.rank !== undefined) metrics.push('世界排名 #' + base.rank);
   const details = [];
-  if (base.trophies !== undefined) details.push('防守杯数 ' + (base.estimate ? '约 ' : '') + base.trophies);
-  if (base.rank !== undefined) details.push('世界排名 #' + base.rank);
   if (base.estimate) {
     const { played, maximum, actual } = base.estimate;
     details.push('实测 ' + actual + ' 杯 · ' + played + '/' + maximum + ' 刀');
@@ -92,7 +93,7 @@ async function createShareImage(base, type) {
   const headerHeight = 148;
   const footerHeight = 244;
   canvas.width = width;
-  canvas.height = headerHeight + 28 + layoutHeight + 22 + lines.length * 38 +
+  canvas.height = headerHeight + 28 + layoutHeight + 22 + metrics.length * 56 + lines.length * 38 +
     (evidence ? 54 + evidenceHeight : 0) + 24 + footerHeight;
 
   ctx.fillStyle = '#f5efe4';
@@ -117,6 +118,10 @@ async function createShareImage(base, type) {
   else text(base.preview ? '阵型图加载失败' : '原帖暂无阵型图', padding, y + 12, 28, '#675d55');
 
   y += layoutHeight + 22;
+  for (const metric of metrics) {
+    text(metric, padding, y, 43, '#292522', true);
+    y += 56;
+  }
   for (const line of lines) {
     text(line, padding, y, 27, '#38312a');
     y += 38;
@@ -130,7 +135,7 @@ async function createShareImage(base, type) {
   ctx.fillStyle = '#e8ddcf';
   ctx.fillRect(0, footerTop, width, footerHeight);
   text('扫码打开阵型', padding, footerTop + 62, 37, '#38312a', true);
-  text('wjtianze.github.io', padding, footerTop + 126, 30, '#675d55');
+  text('更多优质阵型请访问wjtianze.github.io', padding, footerTop + 126, 29, '#675d55');
   drawQr(ctx, base.link, width - padding - 206, footerTop + 19, 206);
 
   return new Promise((resolve, reject) => {

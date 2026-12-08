@@ -1,5 +1,5 @@
 import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=14';
-import { openLayoutShare } from './layout-share.js?v=14';
+import { openLayoutShare } from './layout-share.js?v=15';
 
 const types = {
   legend1: '传奇一',
