@@ -7,34 +7,20 @@
   <meta name="description" content="按大本营、联赛和赛季查找部落冲突阵型，复制阵型链接，查看防守战绩和援军推荐。">
   <title>部落阵型库 · Clash of Clans</title>
   <link rel="icon" href="./assets/town-hall-18.webp" type="image/webp">
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script type="module" src="./app.js?v=3"></script>
 </head>
 <body>
   <header class="masthead">
     <div class="shell masthead-inner">
-      <a class="brand" href="./" aria-label="部落阵型库首页"><span class="brand-mark" aria-hidden="true"></span>部落阵型库</a>
-      <a class="masthead-link" href="#library">浏览阵型 <span aria-hidden="true">↓</span></a>
+      <h1 class="brand"><a href="./"><span class="brand-mark" aria-hidden="true"></span>部落阵型库</a></h1>
+      <div class="masthead-art" aria-hidden="true">
+        <img src="./assets/barbarian.webp" alt="" width="33" height="33">
+        <img src="./assets/archer.webp" alt="" width="29" height="33">
+      </div>
     </div>
   </header>
   <main class="shell">
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-scenery" aria-hidden="true">
-        <span class="terrain"></span>
-        <img class="hall" src="./assets/town-hall-18.webp" alt="" fetchpriority="high">
-        <img class="wall wall-one" src="./assets/wall.webp" alt="">
-        <img class="wall wall-two" src="./assets/wall.webp" alt="">
-        <img class="wall wall-three" src="./assets/wall.webp" alt="">
-        <img class="troop barbarian" src="./assets/barbarian.webp" alt="">
-        <img class="troop archer" src="./assets/archer.webp" alt="">
-      </div>
-      <div class="hero-copy">
-        <p class="hero-kicker"><span></span> CLASH OF CLANS</p>
-        <h1 id="title">部落阵型库</h1>
-        <p>从 4 本到 19 本，找适合这赛季的阵。</p>
-      </div>
-    </section>
     <section class="library" id="library" aria-labelledby="library-title">
       <div class="section-heading"><h2 id="library-title">全部阵型</h2><span id="result-count" aria-live="polite">正在加载</span></div>
       <form class="filters" id="filters">
@@ -53,7 +39,7 @@
     </section>
   </main>
   <footer class="shell footer"><span>部落阵型库</span><a href="https://supercell.com/en/fan-content-policy/cnt/">玩家作品，未经 Supercell 认可</a></footer>
-  <template id="status-template"><div class="status"><img src="./assets/town-hall-16.webp" alt="" width="84" height="84"><h3></h3><p></p><button type="button" class="action secondary" hidden></button></div></template>
+  <template id="status-template"><div class="status"><img src="./assets/town-hall-16.webp" alt="" width="48" height="48"><h3></h3><p></p><button type="button" class="action secondary" hidden></button></div></template>
   <p class="toast" id="toast" role="status" hidden></p>
 </body>
 </html>

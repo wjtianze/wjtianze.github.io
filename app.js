@@ -109,7 +109,9 @@ function compare(a, b) {
 function showStatus(title, description, buttonLabel, handler) {
   const content = $('status-template').content.cloneNode(true);
   content.querySelector('h3').textContent = title;
-  content.querySelector('p').textContent = description;
+  const detail = content.querySelector('p');
+  detail.textContent = description;
+  detail.hidden = !description;
   if (buttonLabel) {
     const button = content.querySelector('button');
     button.hidden = false;
@@ -217,7 +219,7 @@ function render() {
   $('result-count').textContent = matches.length + ' 套阵型';
   if (!matches.length) {
     if (bases.length) showStatus('没有符合条件的阵型', '试试其他本级、类型或赛季。', '清除筛选', reset);
-    else showStatus('阵型库暂时为空', '目前还没有收录阵型。');
+    else showStatus('阵型库暂时为空', '');
     return;
   }
   const cards = node('div', 'cards');
