@@ -1,4 +1,4 @@
-import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js';
+import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=11';
 
 const types = {
   legend1: '传奇一',
@@ -13,8 +13,11 @@ const $ = (id) => document.getElementById(id);
 const results = $('results');
 const season = $('season');
 const sort = $('sort');
+const refresh = $('refresh');
+const refreshLabel = refresh.querySelector('span');
 let bases = [];
 let toastTimer;
+let basesSource = null;
 
 function node(tag, className, text) {
   const element = document.createElement(tag);
@@ -286,26 +289,58 @@ function render() {
   results.replaceChildren(cards);
 }
 
-async function init() {
-  buildChips($('levels'), 'level', [['', '全部'], ...hallLevels.map((n) => [String(n), String(n)])]);
-  buildChips($('types'), 'type', [['', '全部'], ...Object.entries(types)]);
+async function readBases(stamp) {
+  const url = new URL('./bases.json', document.baseURI);
+  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '11');
+  const response = await fetch(url, stamp ? { cache: 'no-store' } : undefined);
+  if (!response.ok) throw new Error('Failed to load bases');
+  const source = await response.text();
+  if (source === basesSource) return { source, records: bases };
+  const data = JSON.parse(source);
+  if (!Array.isArray(data)) throw new Error('Invalid base list');
+  return { source, records: data.map(normalizeBase).filter(Boolean) };
+}
+
+async function loadLibrary(manual = false) {
+  if (results.getAttribute('aria-busy') === 'true' && manual && refresh.disabled) return;
+  refresh.disabled = true;
+  results.setAttribute('aria-busy', 'true');
+  if (manual) refreshLabel.textContent = '刷新中';
   try {
-    const [response] = await Promise.all([fetch('./bases.json'), loadImageIndex()]);
-    if (!response.ok) throw new Error('Failed to load bases');
-    const data = await response.json();
-    if (!Array.isArray(data)) throw new Error('Invalid base list');
-    bases = data.map(normalizeBase).filter(Boolean);
-    season.addEventListener('change', () => { state.season = season.value; render(); });
-    sort.addEventListener('change', () => { state.sort = sort.value; render(); });
-    $('reset').addEventListener('click', reset);
-    render();
+    const previous = new Set(bases.map((base) => new URL(base.link).searchParams.get('id')));
+    const stamp = manual ? String(Date.now()) : undefined;
+    const { source, records } = await readBases(stamp);
+    const imageIndexChanged = await loadImageIndex(stamp);
+    if (manual && imageIndexChanged === null) throw new Error('Failed to refresh image index');
+    const changed = basesSource !== source || imageIndexChanged === true;
+    bases = records;
+    basesSource = source;
+    if (changed || !manual) render();
+    if (manual) {
+      const added = records.filter((base) => !previous.has(new URL(base.link).searchParams.get('id'))).length;
+      notify(added ? '已刷新，新增 ' + added + ' 套阵型' : '已刷新');
+    }
   } catch {
-    $('result-count').textContent = '加载失败';
-    $('filters').querySelectorAll('button, select').forEach((el) => { el.disabled = true; });
-    showStatus('阵型库加载失败', '请刷新页面重试。', '刷新页面', () => location.reload());
+    if (basesSource === null) {
+      $('result-count').textContent = '加载失败';
+      showStatus('阵型库加载失败', '请刷新后重试。', '重试', () => loadLibrary(true));
+    }
+    if (manual) notify('刷新失败，请重试');
   } finally {
+    refreshLabel.textContent = '刷新';
+    refresh.disabled = false;
     results.setAttribute('aria-busy', 'false');
   }
+}
+
+function init() {
+  buildChips($('levels'), 'level', [['', '全部'], ...hallLevels.map((n) => [String(n), String(n)])]);
+  buildChips($('types'), 'type', [['', '全部'], ...Object.entries(types)]);
+  season.addEventListener('change', () => { state.season = season.value; render(); });
+  sort.addEventListener('change', () => { state.sort = sort.value; render(); });
+  $('reset').addEventListener('click', reset);
+  refresh.addEventListener('click', () => loadLibrary(true));
+  void loadLibrary();
 }
 
 init();

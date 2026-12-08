@@ -4,6 +4,7 @@ const packs = new Map();
 const images = new Map();
 const pending = new WeakMap();
 let index = {};
+let indexSource = '';
 
 const observer = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
   for (const { target, isIntersecting } of entries) {
@@ -14,12 +15,22 @@ const observer = 'IntersectionObserver' in window ? new IntersectionObserver((en
   }
 }, { rootMargin: '350px' }) : null;
 
-export async function loadImageIndex() {
+export async function loadImageIndex(stamp) {
   try {
-    const response = await fetch(new URL('index.json', folder));
-    if (response.ok) index = await response.json();
+    const url = new URL('index.json', folder);
+    url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '11');
+    const response = await fetch(url, stamp ? { cache: 'no-store' } : undefined);
+    if (!response.ok) return null;
+    const content = await response.text();
+    const next = JSON.parse(content);
+    if (!next || typeof next !== 'object' || Array.isArray(next)) return null;
+    if (content === indexSource) return false;
+    index = next;
+    indexSource = content;
+    return true;
   } catch {
     // Older deployments use individual image files.
+    return null;
   }
 }
 

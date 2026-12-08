@@ -91,3 +91,9 @@ select{cursor:pointer;max-width:100%}
 .estimate{display:block;color:var(--muted);font-size:12px}
 
 .reinforcement-note{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+
+.masthead-tools{display:flex;align-items:center;gap:12px;flex:none}
+.refresh-button{display:inline-flex;align-items:center;gap:6px;justify-content:center;min-height:44px;min-width:82px;padding:4px 10px;color:#f4eedb;border:1px solid #92784d;border-radius:8px;background:#39312a;font-size:14px;line-height:1;white-space:nowrap}
+.refresh-button:hover{background:#4b3d31}
+.refresh-button:disabled{cursor:default;opacity:.68}
+@media(max-width:440px){.masthead-tools>.masthead-art{display:none}}
