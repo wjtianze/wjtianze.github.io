@@ -77,22 +77,57 @@ function normalizeBase(record) {
   };
 }
 
-function loadMonths() {
-  const months = new Set(bases.map((base) => base.season));
-  const today = new Date();
-  for (let i = 0; i < 12; i++) {
-    const month = new Date(today.getFullYear(), today.getMonth() - i, 1);
-    months.add(month.getFullYear() + '-' + String(month.getMonth() + 1).padStart(2, '0'));
+function matchesFilters(base, except) {
+  return (except === 'level' || !state.level || base.townHall === Number(state.level)) &&
+    (except === 'type' || !state.type || base.type === state.type) &&
+    (except === 'season' || !state.season || base.season === state.season);
+}
+
+function updateChips(id, field, getValue) {
+  const group = $(id);
+  const available = new Set(bases.filter((base) => matchesFilters(base, field)).map(getValue));
+  group.parentElement.hidden = available.size === 0 && !state[field];
+  for (const button of group.children) {
+    const value = button.dataset.value;
+    const selected = value === state[field];
+    button.hidden = value !== '' && !selected && !available.has(value);
+    button.setAttribute('aria-pressed', String(selected));
   }
-  for (const value of [...months].sort().reverse()) {
-    const [year, month] = value.split('-');
-    season.add(new Option(year + '年' + Number(month) + '月', value));
+}
+
+function updateMonths() {
+  const available = new Set(bases.filter((base) => matchesFilters(base, 'season')).map((base) => base.season));
+  if (state.season) available.add(state.season);
+  const months = [...available].sort().reverse();
+  if (months.join() !== [...season.options].slice(1).map((option) => option.value).join()) {
+    season.replaceChildren(new Option('全部赛季', ''));
+    for (const value of months) {
+      const [year, month] = value.split('-');
+      season.add(new Option(year + '年' + Number(month) + '月', value));
+    }
   }
+  season.hidden = months.length < 2 && !state.season;
+  $('season-label').hidden = season.hidden;
+  season.value = state.season;
+}
+
+function updateSort(matches) {
+  const usable = {
+    newest: true,
+    trophies: new Set(matches.map((base) => base.trophies === undefined ? '' : base.type + ':' + base.trophies)).size > 1,
+    rank: new Set(matches.map((base) => base.rank)).size > 1,
+  };
+  if (!usable[state.sort]) state.sort = 'newest';
+  for (const option of sort.options) {
+    option.hidden = !usable[option.value];
+    option.disabled = option.hidden;
+  }
+  $('sort-control').hidden = !usable.trophies && !usable.rank;
+  sort.value = state.sort;
 }
 
 function compare(a, b) {
   const byDate = b.updatedAt.localeCompare(a.updatedAt);
-  if (state.sort === 'oldest') return -byDate;
   if (state.sort === 'rank') return (a.rank ?? Infinity) - (b.rank ?? Infinity) || byDate;
   if (state.sort === 'trophies') {
     const hasA = Number.isInteger(a.trophies);
@@ -204,18 +239,18 @@ function reset() {
 }
 
 function render() {
-  for (const [id, field] of [['levels', 'level'], ['types', 'type']]) {
-    for (const button of $(id).children) button.setAttribute('aria-pressed', String(button.dataset.value === state[field]));
-  }
-  season.value = state.season;
-  sort.value = state.sort;
+  const matches = bases.filter((base) => matchesFilters(base));
   const filtered = Boolean(state.level || state.type || state.season);
+  $('filters').hidden = !bases.length;
+  updateChips('levels', 'level', (base) => String(base.townHall));
+  updateChips('types', 'type', (base) => base.type);
+  updateMonths();
+  updateSort(matches);
   $('reset').hidden = !filtered && state.sort === 'newest';
-  const matches = bases.filter((base) =>
-    (!state.level || base.townHall === Number(state.level)) &&
-    (!state.type || base.type === state.type) &&
-    (!state.season || base.season === state.season)
-  ).sort(compare);
+  const lastRow = $('season-label').parentElement;
+  lastRow.hidden = season.hidden && $('sort-control').hidden && $('reset').hidden;
+  lastRow.classList.toggle('single-select', season.hidden || $('sort-control').hidden);
+  matches.sort(compare);
   $('result-count').textContent = matches.length + ' 套阵型';
   if (!matches.length) {
     if (bases.length) showStatus('没有符合条件的阵型', '试试其他本级、类型或赛季。', '清除筛选', reset);
@@ -236,7 +271,6 @@ async function init() {
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('Invalid base list');
     bases = data.map(normalizeBase).filter(Boolean);
-    loadMonths();
     season.addEventListener('change', () => { state.season = season.value; render(); });
     sort.addEventListener('change', () => { state.sort = sort.value; render(); });
     $('reset').addEventListener('click', reset);
