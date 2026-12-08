@@ -61,10 +61,14 @@ select{cursor:pointer;max-width:100%}
   .section-heading h2{font-size:21px}
   .filters{padding-inline:10px}
   .filter-row{grid-template-columns:57px minmax(0,1fr);gap:7px;padding-block:8px}
-  .chips{gap:5px}
+  .chips{min-width:0;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:3px;margin:-3px}
+  .chips .chip{flex:none;white-space:nowrap}
   .chip,select{min-height:32px;padding:3px 7px}
   .levels .chip:not(:first-child){min-width:29px;padding-inline:5px}
-  .selects{gap:5px 11px}
+  .selects{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5px}
+  .selects select,.sort{width:100%;min-width:0}
+  .sort span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .reset{grid-column:1/-1;justify-self:start}
   .cards{grid-template-columns:1fr}
   .status{min-height:91px;padding:8px}
   .status img{width:38px;height:38px}
@@ -76,10 +80,6 @@ select{cursor:pointer;max-width:100%}
   .section-heading{margin-bottom:7px}
   .filter-row{padding-block:5px;grid-template-columns:53px minmax(0,1fr);gap:5px}
   .chip,select{min-height:29px}
-  .selects{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5px}
-  .selects select,.sort{width:100%;min-width:0}
-  .sort span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-  .reset{grid-column:1/-1;justify-self:start}
   .results{margin-block:8px 12px}
   .status{min-height:62px}
   .status img{width:29px;height:29px}
