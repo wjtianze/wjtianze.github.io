@@ -13,8 +13,7 @@ a{color:inherit;text-decoration:none}
 .masthead-inner{min-height:58px;display:flex;align-items:center;justify-content:space-between}
 .brand{margin:0;font:700 clamp(21px,2.2vw,27px)/1.2 var(--serif);letter-spacing:.06em}
 .brand a{display:flex;align-items:center;gap:10px}
-.brand-mark{width:25px;height:29px;display:inline-grid;place-items:center;background:#e8b964;clip-path:polygon(0 0,100% 0,100% 64%,50% 100%,0 64%)}
-.brand-mark::before{content:"";width:15px;height:16px;background:#362922;clip-path:polygon(0 0,22% 0,22% 28%,39% 28%,39% 0,62% 0,62% 28%,80% 28%,80% 0,100% 0,100% 100%,0 100%)}
+.brand-mark{display:block;width:34px;height:38px;object-fit:contain;filter:drop-shadow(0 2px 2px #0006)}
 .masthead-art{display:flex;align-items:center;gap:5px}
 .masthead-art img{object-fit:contain}
 main.shell{flex:1;padding-top:clamp(16px,3vh,30px)}
@@ -56,7 +55,7 @@ select{cursor:pointer;max-width:100%}
   .shell{width:calc(100% - 26px)}
   .masthead-inner{min-height:49px}
   .masthead-art img{width:26px;height:29px}
-  .brand-mark{width:22px;height:25px}
+  .brand-mark{width:28px;height:32px}
   .section-heading h2{font-size:21px}
   .filters{padding-inline:10px}
   .filter-row{grid-template-columns:57px minmax(0,1fr);gap:7px;padding-block:8px}
