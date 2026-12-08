@@ -75,10 +75,15 @@ function normalizeBase(record) {
   const estimated = Number.isSafeInteger(played) && played > 0 && played < maximum &&
     record.defenseLimit === maximum && Number.isSafeInteger(actual);
   const source = safeUrl(record.source);
+  const publishedAt = typeof record.publishedAt === 'string' &&
+    record.publishedAt.startsWith(record.updatedAt) &&
+    /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d\+08:00$/.test(record.publishedAt)
+    ? record.publishedAt : undefined;
   return {
     townHall: record.townHall,
     type: record.type,
     updatedAt: record.updatedAt,
+    publishedAt,
     season: validMonth(record.season) ? record.season : record.updatedAt.slice(0, 7),
     link: link.href,
     source: source?.hostname === 't.me' ? source.href : undefined,
@@ -143,7 +148,7 @@ function updateSort(matches) {
 }
 
 function compare(a, b) {
-  const byDate = b.updatedAt.localeCompare(a.updatedAt);
+  const byDate = (b.publishedAt ?? b.updatedAt).localeCompare(a.publishedAt ?? a.updatedAt);
   if (state.sort === 'rank') return (a.rank ?? Infinity) - (b.rank ?? Infinity) || byDate;
   if (state.sort === 'trophies') {
     const hasA = Number.isInteger(a.trophies);
@@ -213,9 +218,9 @@ function renderCard(base) {
 
   const body = node('div', 'card-body');
   const meta = node('div', 'card-meta');
-  const time = node('time', '', base.updatedAt);
-  time.dateTime = base.updatedAt;
-  time.title = '更新时间';
+  const time = node('time', '', base.publishedAt ? base.publishedAt.slice(0, 16).replace('T', ' ') : base.updatedAt);
+  time.dateTime = base.publishedAt ?? base.updatedAt;
+  time.title = '发布时间（台北时间）';
   meta.append(node('strong', 'pill', base.townHall + '本'), node('span', 'pill', types[base.type]), time);
   body.append(meta);
 
@@ -291,7 +296,7 @@ function render() {
 
 async function readBases(stamp) {
   const url = new URL('./bases.json', document.baseURI);
-  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '11');
+  url.searchParams.set(stamp ? 'refresh' : 'v', stamp ?? '12');
   const response = await fetch(url, stamp ? { cache: 'no-store' } : undefined);
   if (!response.ok) throw new Error('Failed to load bases');
   const source = await response.text();
