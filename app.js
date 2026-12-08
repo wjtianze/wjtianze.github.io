@@ -6,7 +6,7 @@ const types = {
   legend3: '传奇三',
   war: '部落战/联赛',
 };
-const hallLevels = Array.from({ length: 16 }, (_, i) => i + 4);
+const hallLevels = Array.from({ length: 16 }, (_, i) => 19 - i);
 const legendTypes = ['legend1', 'legend2', 'legend3'];
 const state = { level: '', type: '', season: '', sort: 'newest' };
 const $ = (id) => document.getElementById(id);

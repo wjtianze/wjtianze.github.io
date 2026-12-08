@@ -63,11 +63,13 @@ select{cursor:pointer;max-width:100%}
   .filter-row{grid-template-columns:57px minmax(0,1fr);gap:7px;padding-block:8px}
   .chips{min-width:0;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:3px;margin:-3px}
   .chips .chip{flex:none;white-space:nowrap}
+  .type-filter .chips{grid-column:1/-1;overflow:visible;margin:0;padding:0}
+  .type-filter .chip{flex:1 0 auto;padding-inline:4px;font-size:clamp(10px,3.5vw,12px)}
   .chip,select{min-height:32px;padding:3px 7px}
   .levels .chip:not(:first-child){min-width:29px;padding-inline:5px}
   .selects{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:5px}
   .selects select,.sort{width:100%;min-width:0}
-  .sort span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .type-filter .filter-label,.sort span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .reset{grid-column:1/-1;justify-self:start}
   .cards{grid-template-columns:1fr}
   .status{min-height:91px;padding:8px}
