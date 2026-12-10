@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#272423">
+  <meta name="description" content="按大本营、阵型类型和赛季查找部落冲突阵型，浏览电竞阵型、查看防守战绩和复制链接。">
+  <title>部落阵型库 · Clash of Clans</title>
+  <link rel="icon" href="./assets/town-hall-18.webp" type="image/webp">
+  <link rel="stylesheet" href="./style.css?v=15">
+  <!-- Bump the module URL on frontend releases so open clients can detect the update. -->
+  <script type="module" src="./app.js?v=15"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <h1 class="brand"><a href="./"><img class="brand-mark" src="./assets/town-hall-18.webp" alt="" width="34" height="38">部落阵型库</a></h1>
+      <div class="masthead-tools">
+        <button class="refresh-button" type="button" id="refresh" disabled><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.4 7a7 7 0 0 1 11.5-.6L20 9M4 15l2.1 2.6A7 7 0 0 0 17.6 17"/></svg><span>刷新</span></button>
+        <div class="masthead-art" aria-hidden="true">
+          <img src="./assets/barbarian.webp" alt="" width="33" height="33">
+          <img src="./assets/archer.webp" alt="" width="29" height="33">
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="library-toolbar">
+        <div class="section-heading"><h2 id="library-title">全部阵型</h2><span id="result-count" aria-live="polite">正在加载</span></div>
+        <form class="filters" id="filters" hidden>
+          <div class="filter-row"><span class="filter-label" id="levels-label">大本营</span><div class="chips levels" id="levels" role="group" aria-labelledby="levels-label"></div></div>
+          <div class="filter-row type-filter"><span class="filter-label" id="types-label">阵型类型</span><div class="chips" id="types" role="group" aria-labelledby="types-label"></div></div>
+          <div class="filter-row filter-last">
+            <label class="filter-label" id="season-label" for="season">赛季</label>
+            <div class="selects"><select id="season" name="season"><option value="">全部赛季</option></select>
+              <label class="sort" id="sort-control"><span>排序</span><select id="sort" name="sort"><option value="newest">发布时间 · 最新</option><option value="trophies">防守杯数 · 最佳</option><option value="rank">世界排名 · 最佳</option></select></label>
+              <button class="reset" id="reset" type="button" hidden>清除筛选</button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div id="results" class="results" aria-busy="true"></div>
+      <noscript><p class="status">请启用 JavaScript 以浏览阵型。</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer"><span>部落阵型库</span><a href="https://supercell.com/en/fan-content-policy/cnt/">玩家作品，未经 Supercell 认可</a></footer>
+  <template id="status-template"><div class="status"><img src="./assets/town-hall-16.webp" alt="" width="48" height="48"><h3></h3><p></p><button type="button" class="action secondary" hidden></button></div></template>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <dialog class="share-dialog" id="layout-share" aria-labelledby="share-heading">
+    <div class="share-heading">
+      <h2 id="share-heading">分享阵型</h2>
+      <form method="dialog"><button class="action secondary">关闭</button></form>
+    </div>
+    <p id="share-status" role="status"></p>
+    <img class="share-preview" id="share-preview" alt="含阵型信息和游戏链接二维码的分享图" hidden>
+    <div class="share-actions" id="share-actions" hidden>
+      <a class="action primary" id="share-download" download>下载图片</a>
+      <button type="button" class="action secondary" id="share-native" hidden>分享图片</button>
+      <button type="button" class="action secondary" id="share-copy" hidden>复制图片</button>
+    </div>
+  </dialog>
+</body>
+</html>
