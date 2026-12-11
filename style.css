@@ -115,12 +115,15 @@ select{cursor:pointer;max-width:100%}
 /* Version history stays separate from the name-only select. */
 .library-stats{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 10px;text-align:right}
 .version-history-trigger{padding:4px 6px;border:0;background:none;text-decoration:underline;text-underline-offset:2px;font-size:13px;font-weight:700;cursor:pointer}
-.version-history{width:min(540px,calc(100% - 22px));max-width:none;max-height:85svh;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--paper);overflow-y:auto}
+.version-history{width:min(540px,calc(100% - 22px));max-width:none;max-height:85svh;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--paper);overflow:hidden}
+.version-history[open]{display:flex;flex-direction:column}
 .version-history::backdrop{background:#181512a8}
-.version-history-heading{display:flex;gap:8px;justify-content:space-between;align-items:center}
+.version-history-heading{display:flex;gap:8px;justify-content:space-between;align-items:center;flex:none}
 .version-history-heading h2{font-size:18px;margin:0}
 .version-history p{font-size:12px;margin:8px 0 12px}
-.version-history table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+.version-history-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
+.version-history table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;text-align:left}
+.version-history thead th{position:sticky;top:0;z-index:1;background:var(--paper)}
 .version-history th,.version-history td{padding:7px 4px;border-bottom:1px solid var(--line)}
 .version-history td{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:360px){.version-history{padding:8px}.version-history table{font-size:12px}.version-history th,.version-history td{padding-inline:2px}}

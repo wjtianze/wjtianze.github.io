@@ -7,9 +7,9 @@
   <meta name="description" content="按大本营、阵型类型和版本查找部落冲突阵型，浏览电竞阵型、查看防守战绩和复制链接。">
   <title>部落阵型库 · Clash of Clans</title>
   <link rel="icon" href="./assets/town-hall-18.webp" type="image/webp">
-  <link rel="stylesheet" href="./style.css?v=16">
+  <link rel="stylesheet" href="./style.css?v=17">
   <!-- Bump the module URL on frontend releases so open clients can detect the update. -->
-  <script type="module" src="./app.js?v=18"></script>
+  <script type="module" src="./app.js?v=19"></script>
 </head>
 <body>
   <header class="masthead">
@@ -53,10 +53,12 @@
       <form method="dialog"><button class="action secondary">关闭</button></form>
     </div>
     <p>国际服每个版本于开始日期 UTC 08:00（台北 16:00）生效，到结束日期的同一时刻切换至下一版。</p>
-    <table>
-      <thead><tr><th scope="col">版本</th><th scope="col">开始</th><th scope="col">结束</th></tr></thead>
-      <tbody id="version-history-rows"></tbody>
-    </table>
+    <div class="version-history-scroll" tabindex="0" role="region" aria-label="版本起止日期">
+      <table>
+        <thead><tr><th scope="col">版本</th><th scope="col">开始</th><th scope="col">结束</th></tr></thead>
+        <tbody id="version-history-rows"></tbody>
+      </table>
+    </div>
   </dialog>
   <dialog class="share-dialog" id="layout-share" aria-labelledby="share-heading">
     <div class="share-heading">
