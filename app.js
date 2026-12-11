@@ -1,5 +1,6 @@
 import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=14';
 import { openLayoutShare } from './layout-share.js?v=15';
+import { gameVersions, getGameVersion, previousCalendarDay, preVersion } from './game-versions.js?v=1';
 
 const types = {
   legend1: '传奇一',
@@ -10,10 +11,10 @@ const types = {
 };
 const hallLevels = Array.from({ length: 16 }, (_, i) => 19 - i);
 const legendTypes = ['legend1', 'legend2', 'legend3'];
-const state = { level: '', type: '', season: '', sort: 'newest' };
+const state = { level: '', type: '', version: '', sort: 'newest' };
 const $ = (id) => document.getElementById(id);
 const results = $('results');
-const season = $('season');
+const version = $('version');
 const sort = $('sort');
 const refresh = $('refresh');
 const refreshLabel = refresh.querySelector('span');
@@ -40,10 +41,6 @@ function buildChips(element, field, options) {
     });
     element.append(chip);
   }
-}
-
-function validMonth(value) {
-  return typeof value === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(value);
 }
 
 function validDate(value) {
@@ -86,7 +83,7 @@ function normalizeBase(record) {
     type: record.type,
     updatedAt: record.updatedAt,
     publishedAt,
-    season: validMonth(record.season) ? record.season : record.updatedAt.slice(0, 7),
+    version: getGameVersion(publishedAt?.slice(0, 10) ?? record.updatedAt).start,
     link: link.href,
     source: source?.hostname === 't.me' ? source.href : undefined,
     pdfPage: Number.isSafeInteger(record.pdfPage) && record.pdfPage > 0 ? record.pdfPage : undefined,
@@ -103,7 +100,7 @@ function normalizeBase(record) {
 function matchesFilters(base, except) {
   return (except === 'level' || !state.level || base.townHall === Number(state.level)) &&
     (except === 'type' || !state.type || base.type === state.type) &&
-    (except === 'season' || !state.season || base.season === state.season);
+    (except === 'version' || !state.version || base.version === state.version);
 }
 
 function updateChips(id, field, getValue) {
@@ -118,20 +115,35 @@ function updateChips(id, field, getValue) {
   }
 }
 
-function updateMonths() {
-  const available = new Set(bases.filter((base) => matchesFilters(base, 'season')).map((base) => base.season));
-  if (state.season) available.add(state.season);
-  const months = [...available].sort().reverse();
-  if (months.join() !== [...season.options].slice(1).map((option) => option.value).join()) {
-    season.replaceChildren(new Option('全部赛季', ''));
-    for (const value of months) {
-      const [year, month] = value.split('-');
-      season.add(new Option(year + '年' + Number(month) + '月', value));
-    }
+function updateVersions() {
+  const available = new Set(bases.filter((base) => matchesFilters(base, 'version')).map((base) => base.version));
+  if (state.version) available.add(state.version);
+  const options = [preVersion, ...gameVersions].reverse().filter(({ start }) => available.has(start));
+  if (options.map(({ start }) => start).join() !== [...version.options].slice(1).map((option) => option.value).join()) {
+    version.replaceChildren(new Option('全部版本', ''));
+    for (const { start, name } of options) version.add(new Option(name, start));
   }
-  season.hidden = months.length < 2 && !state.season;
-  $('season-label').hidden = season.hidden;
-  season.value = state.season;
+  version.hidden = options.length < 2 && !state.version;
+  $('version-label').hidden = version.hidden;
+  version.value = state.version;
+}
+
+function initVersionHistory() {
+  const history = $('version-history');
+  const table = $('version-history-rows');
+  const rows = gameVersions.map(({ start, name }, i) => {
+    const row = node('tr');
+    const label = node('th', '', name);
+    label.scope = 'row';
+    const end = gameVersions[i + 1]?.start;
+    row.append(label, node('td', '', start), node('td', '', end ? previousCalendarDay(end) : '至今'));
+    return row;
+  });
+  table.replaceChildren(...rows.reverse());
+  const show = () => { if (!history.open) history.showModal(); };
+  $('show-version-history').addEventListener('click', show);
+  if (location.hash === '#version-history') show();
+  window.addEventListener('hashchange', () => { if (location.hash === '#version-history') show(); });
 }
 
 function updateSort(matches) {
@@ -270,27 +282,27 @@ function renderCard(base) {
 }
 
 function reset() {
-  Object.assign(state, { level: '', type: '', season: '', sort: 'newest' });
+  Object.assign(state, { level: '', type: '', version: '', sort: 'newest' });
   render();
 }
 
 function render() {
   resetImageObserver();
   const matches = bases.filter((base) => matchesFilters(base));
-  const filtered = Boolean(state.level || state.type || state.season);
+  const filtered = Boolean(state.level || state.type || state.version);
   $('filters').hidden = !bases.length;
   updateChips('levels', 'level', (base) => String(base.townHall));
   updateChips('types', 'type', (base) => base.type);
-  updateMonths();
+  updateVersions();
   updateSort(matches);
   $('reset').hidden = !filtered && state.sort === 'newest';
-  const lastRow = $('season-label').parentElement;
-  lastRow.hidden = season.hidden && $('sort-control').hidden && $('reset').hidden;
-  lastRow.classList.toggle('single-select', season.hidden || $('sort-control').hidden);
+  const lastRow = $('version-label').parentElement;
+  lastRow.hidden = version.hidden && $('sort-control').hidden && $('reset').hidden;
+  lastRow.classList.toggle('single-select', version.hidden || $('sort-control').hidden);
   matches.sort(compare);
   $('result-count').textContent = matches.length + ' 套阵型';
   if (!matches.length) {
-    if (bases.length) showStatus('没有符合条件的阵型', '试试其他本级、类型或赛季。', '清除筛选', reset);
+    if (bases.length) showStatus('没有符合条件的阵型', '试试其他本级、类型或版本。', '清除筛选', reset);
     else showStatus('阵型库暂时为空', '');
     return;
   }
@@ -365,9 +377,10 @@ async function loadLibrary(manual = false) {
 }
 
 function init() {
+  initVersionHistory();
   buildChips($('levels'), 'level', [['', '全部'], ...hallLevels.map((n) => [String(n), String(n)])]);
   buildChips($('types'), 'type', [['', '全部'], ...Object.entries(types)]);
-  season.addEventListener('change', () => { state.season = season.value; render(); });
+  version.addEventListener('change', () => { state.version = version.value; render(); });
   sort.addEventListener('change', () => { state.sort = sort.value; render(); });
   $('reset').addEventListener('click', reset);
   refresh.addEventListener('click', () => loadLibrary(true));
