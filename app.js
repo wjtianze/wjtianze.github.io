@@ -1,6 +1,6 @@
 import { bindLayoutImage, loadImageIndex, resetImageObserver } from './layout-media.js?v=14';
 import { openLayoutShare } from './layout-share.js?v=15';
-import { gameVersions, getGameVersion, previousCalendarDay, preVersion } from './game-versions.js?v=1';
+import { gameVersions, getGameVersion, preVersion } from './game-versions.js?v=2';
 
 const types = {
   legend1: '传奇一',
@@ -83,7 +83,7 @@ function normalizeBase(record) {
     type: record.type,
     updatedAt: record.updatedAt,
     publishedAt,
-    version: getGameVersion(publishedAt?.slice(0, 10) ?? record.updatedAt).start,
+    version: getGameVersion(publishedAt ?? record.updatedAt).start,
     link: link.href,
     source: source?.hostname === 't.me' ? source.href : undefined,
     pdfPage: Number.isSafeInteger(record.pdfPage) && record.pdfPage > 0 ? record.pdfPage : undefined,
@@ -136,7 +136,7 @@ function initVersionHistory() {
     const label = node('th', '', name);
     label.scope = 'row';
     const end = gameVersions[i + 1]?.start;
-    row.append(label, node('td', '', start), node('td', '', end ? previousCalendarDay(end) : '至今'));
+    row.append(label, node('td', '', start), node('td', '', end ?? '至今'));
     return row;
   });
   table.replaceChildren(...rows.reverse());

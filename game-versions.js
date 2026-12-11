@@ -1,4 +1,4 @@
-// Asia/Taipei calendar dates. Append one entry per verified gameplay boundary,
+// Release dates; each boundary is 08:00 UTC / 16:00 Asia/Taipei. Append one entry per verified gameplay boundary,
 // in ascending order. Bump this module's import and index.html's app.js cache keys.
 export const gameVersions = [
   ["2025-06-16","17本-精工防御推出"],
@@ -31,15 +31,13 @@ export const gameVersions = [
 
 export const preVersion = { start: 'before', name: '更早版本' };
 
-export function getGameVersion(date) {
+// Timestamped records use their Taipei publication time. Date-only legacy
+// records keep their existing day-based classification.
+export function getGameVersion(published) {
   for (let i = gameVersions.length - 1; i >= 0; i--) {
-    if (date >= gameVersions[i].start) return gameVersions[i];
+    const { start } = gameVersions[i];
+    const boundary = published.length === 10 ? start : start + 'T16:00:00+08:00';
+    if (published >= boundary) return gameVersions[i];
   }
   return preVersion;
-}
-
-export function previousCalendarDay(date) {
-  const utc = new Date(date + 'T00:00:00Z');
-  utc.setUTCDate(utc.getUTCDate() - 1);
-  return utc.toISOString().slice(0, 10);
 }
