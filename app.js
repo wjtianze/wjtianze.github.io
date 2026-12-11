@@ -343,14 +343,14 @@ async function reloadUpdatedPage(stamp) {
   }
 }
 
-async function loadLibrary(manual = false) {
-  if (results.getAttribute('aria-busy') === 'true' && manual && refresh.disabled) return;
+async function loadLibrary(manual = false, background = false) {
+  if ((manual || background) && refresh.disabled) return;
   refresh.disabled = true;
   results.setAttribute('aria-busy', 'true');
   if (manual) refreshLabel.textContent = '刷新中';
   try {
-    const stamp = manual ? String(Date.now()) : undefined;
-    if (stamp && await reloadUpdatedPage(stamp)) return;
+    const stamp = manual || background ? String(Date.now()) : new URL(location.href).searchParams.get('android') || undefined;
+    if (manual && await reloadUpdatedPage(stamp)) return;
     const previous = new Set(bases.map((base) => new URL(base.link).searchParams.get('id')));
     const { source, records } = await readBases(stamp);
     const imageIndexChanged = await loadImageIndex(stamp);
@@ -358,7 +358,7 @@ async function loadLibrary(manual = false) {
     const changed = basesSource !== source || imageIndexChanged === true;
     bases = records;
     basesSource = source;
-    if (changed || !manual) render();
+    if (changed) render();
     if (manual) {
       const added = records.filter((base) => !previous.has(new URL(base.link).searchParams.get('id'))).length;
       notify(added ? '已刷新，新增 ' + added + ' 套阵型' : '已刷新');
@@ -384,6 +384,7 @@ function init() {
   sort.addEventListener('change', () => { state.sort = sort.value; render(); });
   $('reset').addEventListener('click', reset);
   refresh.addEventListener('click', () => loadLibrary(true));
+  document.addEventListener('layout-app-sync', () => loadLibrary(false, true));
   void loadLibrary();
 }
 
