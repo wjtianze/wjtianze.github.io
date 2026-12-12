@@ -86,7 +86,15 @@ function searchText(base) {
   return searchIndex.get(base);
 }
 
+// Split only a complete level + category, preserving version names, URLs and layout IDs.
+function splitSearchTerm(term) {
+  const joined = term.match(/^(.+?)(传奇[一二三123]?|部落战(?:\/联赛)?|联赛|电竞)$/);
+  return joined && searchLevels.has(joined[1]) ? joined.slice(1) : [term];
+}
+
 function searchTerm(term) {
+  const post = term.match(/^#(\d+)$/);
+  if (post) return base => base.source && new URL(base.source).pathname.replace(/\/$/, '').endsWith('/' + post[1]);
   const level = searchLevels.get(term);
   if (level) return base => base.townHall === level;
   if (term === '传奇') return base => legendTypes.includes(base.type);
@@ -102,7 +110,7 @@ function searchBases() {
   if (!state.query) return bases;
   const tests = fold(state.query).trim().replace(/th\s+(?=\d)/g, 'th')
     .replace(/传奇\s+([一二三123])(?=\s|$)/g, '传奇$1')
-    .split(/\s+/).map(searchTerm);
+    .split(/\s+/).flatMap(splitSearchTerm).map(searchTerm);
   return bases.filter(base => tests.every(test => test(base)));
 }
 
