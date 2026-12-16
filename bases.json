@@ -88,4 +88,20 @@
     "publishedAt": "2026-12-16T11:56:00+08:00",
     "publishedAtPrecision": "minute"
   }
+,
+  {
+    "townHall": 19,
+    "type": "legend2",
+    "updatedAt": "2026-12-16",
+    "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFwAAAALOJ38HSKT9gU9yx7l_wYve",
+    "source": "https://t.me/clashwithwoc/3853",
+    "preview": "./layout-media/3853-1.webp",
+    "defenseImage": "./layout-media/3853-1-def.webp",
+    "trophies": 415,
+    "defenseActual": 332,
+    "defensePlayed": 24,
+    "defenseLimit": 30,
+    "publishedAt": "2026-12-16T14:30:00+08:00",
+    "publishedAtPrecision": "minute"
+  }
 ]
