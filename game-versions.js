@@ -27,6 +27,7 @@ export const gameVersions = [
   ["2026-10-21","18本-烈焰之心削弱"],
   ["2026-11-16","19本推出"],
   ["2026-12-10","19本-暴雪战斧推出"],
+  ["2026-12-31","19本-第五期精工防御"],
 ].map(([start, name]) => ({ start, name }));
 
 export const preVersion = { start: 'before', name: '更早版本' };
